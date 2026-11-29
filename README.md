@@ -1,21 +1,4 @@
 <div align="center">
-  <img src="koi/koi.gif" width="156" alt="GitKoi — daily GitHub activity"/>
-</div>
-
-<h3 align="center">MY TOTAL STATS</h3>
-
-<!-- AUTO-CODE-STATS:START -->
-<table align="center">
-  <tr>
-    <td align="center"><strong>REPOSITORIES</strong><br/>21</td><td align="center"><strong>TRACKED FILES</strong><br/>3,737</td><td align="center"><strong>LINES</strong><br/>826,694</td><td align="center"><strong>CHARACTERS</strong><br/>35,942,253</td><td align="center"><strong>WORDS</strong><br/>3,735,994</td><td align="center"><strong>STARS / FORKS</strong><br/>3 / 4</td>
-  </tr>
-</table>
-
-<p align="center"><sub>Snapshot: 2026-11-29 UTC · 19 owned / 2 contributed · repository-wide totals, not authorship totals.</sub></p>
-<p align="center"><sub>1 repository scan(s) were unavailable in this snapshot.</sub></p>
-<!-- AUTO-CODE-STATS:END -->
-
-<div align="center">
   <img src="assets/profile/hero.svg" width="100%" alt="Vireon — Products / Systems / Experiences"/>
 </div>
 
@@ -63,4 +46,18 @@
   <div align="center"><img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker"/> <img src="https://img.shields.io/badge/Terraform-111111?style=flat-square&logo=terraform&logoColor=FFFFFF" alt="Terraform"/> <img src="https://img.shields.io/badge/CMake-111111?style=flat-square" alt="CMake"/> <img src="https://img.shields.io/badge/Cargo-111111?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Cargo"/> <img src="https://img.shields.io/badge/Gradle-111111?style=flat-square&logo=gradle&logoColor=FFFFFF" alt="Gradle"/> <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git"/> <img src="https://img.shields.io/badge/npm-111111?style=flat-square&logo=npm&logoColor=FFFFFF" alt="npm"/> <img src="https://img.shields.io/badge/Android-111111?style=flat-square&logo=android&logoColor=FFFFFF" alt="Android"/> <img src="https://img.shields.io/badge/Windows-111111?style=flat-square&logo=windows&logoColor=FFFFFF" alt="Windows"/> <img src="https://img.shields.io/badge/macOS-111111?style=flat-square&logo=apple&logoColor=FFFFFF" alt="macOS"/> <img src="https://img.shields.io/badge/Argon2id-111111?style=flat-square" alt="Argon2id"/> <img src="https://img.shields.io/badge/AES-256-GCM-111111?style=flat-square" alt="AES-256-GCM"/> <img src="https://img.shields.io/badge/SHA-256-111111?style=flat-square" alt="SHA-256"/> <img src="https://img.shields.io/badge/HMAC-SHA256-111111?style=flat-square" alt="HMAC-SHA256"/></div>
 
   <sub>Technologies evidenced across my accessible projects; not every item is used in every product.</sub>
+
+<div align="center">
+  <img src="koi/koi.gif" width="156" alt="GitKoi — daily GitHub activity"/>
+</div>
+
+<h3 align="center">MY TOTAL STATS</h3>
+
+<!-- AUTO-CODE-STATS:START -->
+<table align="center">
+  <tr>
+    <td align="center"><strong>REPOSITORIES</strong><br/>21</td><td align="center"><strong>TRACKED FILES</strong><br/>3,737</td><td align="center"><strong>LINES</strong><br/>826,694</td><td align="center"><strong>CHARACTERS</strong><br/>35,942,253</td><td align="center"><strong>WORDS</strong><br/>3,735,994</td><td align="center"><strong>STARS / FORKS</strong><br/>3 / 4</td>
+  </tr>
+</table>
+<!-- AUTO-CODE-STATS:END -->
 </details>
