@@ -5,6 +5,7 @@ from __future__ import annotations
 import concurrent.futures
 import datetime as dt
 import json
+from html import escape as escape_html
 import os
 import re
 import subprocess
@@ -18,6 +19,7 @@ OWNER = os.environ.get("GITHUB_OWNER", "VireonNoctis")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
 README_PATH = Path(os.environ.get("README_PATH", "README.md"))
 STATS_JSON_PATH = Path(os.environ.get("STATS_JSON_PATH", "code-stats.json"))
+STATS_SVG_PATH = Path(os.environ.get("STATS_SVG_PATH", "assets/profile/stats.svg"))
 REPO_CONFIG_PATH = Path(os.environ.get("REPO_CONFIG_PATH", ".github/code_stats_repositories.json"))
 START = "<!-- AUTO-CODE-STATS:START -->"
 END = "<!-- AUTO-CODE-STATS:END -->"
@@ -465,26 +467,218 @@ def markdown_cell(value: object) -> str:
     return " ".join(str(value or "").replace("|", r"\|").split())
 
 
+
 def build_readme_block(stats: dict) -> str:
-    """Render only the user's total metrics; omit repository-by-repository prose."""
-    totals = stats["totals"]
-    values = [
-        ("REPOSITORIES", totals.get("repositories", 0)),
-        ("FILES", totals.get("files", 0)),
-        ("LINES", totals.get("lines", 0)),
-        ("CHARACTERS", totals.get("characters", 0)),
-        ("WORDS", totals.get("words", 0)),
-        ("STARS / FORKS", f"{number(int(totals.get('stars', 0)))} / {number(int(totals.get('forks', 0)))}"),
-    ]
-    cells = [
-        f'<td align="center"><strong>{label}</strong><br/>{number(value) if isinstance(value, int) else value}</td>'
-        for label, value in values
-    ]
+    """Keep the live stats display in one generated SVG."""
     return "\n".join([
-        '<h3 align="center">MY TOTAL STATS</h3>',
-        '<table align="center">',
-        '  <tr>' + "".join(cells) + '</tr>',
-        '</table>',
+        '<div align="center">',
+        '  <img src="assets/profile/stats.svg" width="100%" alt="GitHub statistics" />',
+        '</div>',
+    ])
+
+
+def graphql_request(query: str, variables: dict) -> dict:
+    """Execute an authenticated GitHub GraphQL request."""
+    if not TOKEN:
+        raise RuntimeError("GitHub token is not configured")
+    payload = json.dumps({"query": query, "variables": variables}).encode("utf-8")
+    request = urllib.request.Request(
+        f"{API}/graphql",
+        data=payload,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "vireon-profile-stats",
+            "Authorization": "Bearer " + TOKEN,
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        result = json.load(response)
+    if result.get("errors"):
+        message = result["errors"][0].get("message", "Unknown GraphQL error")
+        raise RuntimeError(f"GitHub GraphQL request failed: {message}")
+    data = result.get("data")
+    if not isinstance(data, dict):
+        raise RuntimeError("GitHub GraphQL response did not contain data")
+    return data
+
+
+def calculate_contribution_streaks(
+    contribution_days: list[dict],
+    today: dt.date | None = None,
+) -> dict[str, int]:
+    """Calculate current and longest consecutive days with at least one contribution."""
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    active_days = {
+        dt.date.fromisoformat(str(day["date"]))
+        for day in contribution_days
+        if int(day.get("contributionCount", 0)) > 0
+    }
+    if not active_days:
+        return {"currentStreakDays": 0, "longestStreakDays": 0}
+
+    current_anchor = today if today in active_days else today - dt.timedelta(days=1)
+    current = 0
+    cursor = current_anchor
+    while cursor in active_days:
+        current += 1
+        cursor -= dt.timedelta(days=1)
+
+    longest = 0
+    run = 0
+    previous = None
+    for contribution_date in sorted(active_days):
+        if previous is not None and contribution_date == previous + dt.timedelta(days=1):
+            run += 1
+        else:
+            run = 1
+        longest = max(longest, run)
+        previous = contribution_date
+
+    return {"currentStreakDays": current, "longestStreakDays": longest}
+
+
+def collect_github_activity() -> dict:
+    """Collect all-time GitHub-recognized commits and contribution-calendar streaks."""
+    profile_query = """
+        query ProfileCreatedAt($login: String!) {
+          user(login: $login) {
+            createdAt
+          }
+        }
+    """
+    profile_data = graphql_request(profile_query, {"login": OWNER})
+    user = profile_data.get("user")
+    if not isinstance(user, dict) or not user.get("createdAt"):
+        raise RuntimeError(f"GitHub user {OWNER} was not found")
+
+    created_at = dt.datetime.fromisoformat(str(user["createdAt"]).replace("Z", "+00:00"))
+    today = dt.datetime.now(dt.timezone.utc).date()
+    start_date = created_at.date()
+    commit_total = 0
+    contribution_days: list[dict] = []
+
+    contribution_query = """
+        query ProfileContributions($login: String!, $from: DateTime!, $to: DateTime!) {
+          user(login: $login) {
+            contributionsCollection(from: $from, to: $to) {
+              totalCommitContributions
+              contributionCalendar {
+                weeks {
+                  contributionDays {
+                    date
+                    contributionCount
+                  }
+                }
+              }
+            }
+          }
+        }
+    """
+
+    # GitHub limits a contributionsCollection time range to one year.
+    # Use non-overlapping 365-day windows to cover the account's full history.
+    while start_date <= today:
+        end_date = min(start_date + dt.timedelta(days=364), today)
+        start_at = dt.datetime.combine(start_date, dt.time.min, tzinfo=dt.timezone.utc)
+        end_at = dt.datetime.combine(
+            end_date,
+            dt.time(23, 59, 59),
+            tzinfo=dt.timezone.utc,
+        )
+        data = graphql_request(
+            contribution_query,
+            {
+                "login": OWNER,
+                "from": start_at.isoformat(timespec="seconds").replace("+00:00", "Z"),
+                "to": end_at.isoformat(timespec="seconds").replace("+00:00", "Z"),
+            },
+        )
+        account = data.get("user")
+        if not isinstance(account, dict):
+            raise RuntimeError(f"GitHub user {OWNER} was not found while reading contributions")
+        collection = account.get("contributionsCollection") or {}
+        commit_total += int(collection.get("totalCommitContributions", 0))
+        calendar = collection.get("contributionCalendar") or {}
+        for week in calendar.get("weeks", []):
+            contribution_days.extend(week.get("contributionDays", []))
+        start_date = end_date + dt.timedelta(days=1)
+
+    return {
+        "available": True,
+        "totalCommits": commit_total,
+        **calculate_contribution_streaks(contribution_days, today),
+        "streakBasis": "GitHub contribution calendar",
+    }
+
+
+def build_stats_svg(stats: dict) -> str:
+    """Render the profile's daily monochrome activity and language panel."""
+    totals = stats.get("totals", {})
+    activity = stats.get("githubActivity", {})
+    activity_available = bool(activity.get("available"))
+
+    def activity_value(key: str) -> str:
+        value = activity.get(key)
+        if not activity_available or value is None:
+            return "—"
+        return number(int(value))
+
+    ignored_languages = {
+        "Markdown", "Plain text", "JSON", "JSONC", "JSON5", "YAML",
+        "TOML", "INI / config", "Config", "XML", "SVG", "Properties",
+        "Other text/config", "Jupyter Notebook",
+    }
+    languages = [
+        item for item in stats.get("languages", [])
+        if item.get("language") not in ignored_languages and int(item.get("lines", 0)) > 0
+    ][:4]
+    maximum_lines = max((int(item.get("lines", 0)) for item in languages), default=1)
+
+    language_rows: list[str] = []
+    for index, item in enumerate(languages):
+        y = 252 + index * 36
+        line_count = int(item.get("lines", 0))
+        bar_width = max(4, min(640, round((line_count / maximum_lines) * 640 / 4) * 4))
+        language_name = escape_html(str(item.get("language", "Unknown")))
+        language_rows.extend([
+            f'<text x="36" y="{y + 12}" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">{language_name}</text>',
+            f'<rect x="256" y="{y}" width="640" height="8" rx="4" fill="#282828"/>',
+            f'<rect x="256" y="{y}" width="{bar_width}" height="8" rx="4" fill="#E8E8E8"/>',
+            f'<text x="1084" y="{y + 12}" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">{number(line_count)}</text>',
+        ])
+
+    if not language_rows:
+        language_rows.append(
+            '<text x="36" y="276" fill="#A8A8A8" font-family="system-ui, sans-serif" font-size="13">No language data</text>'
+        )
+
+    repository_count = number(int(totals.get("repositories", 0)))
+    source_lines = number(int(totals.get("lines", 0)))
+
+    return "\n".join([
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="416" viewBox="0 0 1120 416" role="img" aria-labelledby="profile-stats-title profile-stats-desc">',
+        '  <title id="profile-stats-title">GitHub statistics</title>',
+        '  <desc id="profile-stats-desc">Total commits, current and longest contribution streaks, and the most used programming languages.</desc>',
+        '  <rect x="1" y="1" width="1118" height="414" rx="8" fill="#111111" stroke="#383838" stroke-width="1"/>',
+        '  <text x="36" y="36" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2">GITHUB / ACTIVITY</text>',
+        '  <path d="M36 56H1084" stroke="#383838" stroke-width="1"/>',
+        '  <path d="M372 76V168M744 76V168" stroke="#383838" stroke-width="1"/>',
+        '  <text x="36" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">TOTAL COMMITS</text>',
+        f'  <text x="36" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">{activity_value("totalCommits")}</text>',
+        '  <text x="404" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">STREAK / DAYS</text>',
+        f'  <text x="404" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">{activity_value("currentStreakDays")}</text>',
+        '  <text x="776" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">MAX STREAK / DAYS</text>',
+        f'  <text x="776" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">{activity_value("longestStreakDays")}</text>',
+        '  <path d="M36 192H1084" stroke="#383838" stroke-width="1"/>',
+        '  <text x="36" y="228" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">MOST USED LANGUAGES</text>',
+        *[f"  {row}" for row in language_rows],
+        '  <path d="M36 392H1084" stroke="#383838" stroke-width="1"/>',
+        f'  <text x="36" y="408" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2">REPOSITORIES  {repository_count}</text>',
+        f'  <text x="1084" y="408" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2">SOURCE LINES  {source_lines}</text>',
+        '</svg>',
     ])
 
 def main() -> None:
@@ -511,6 +705,17 @@ def main() -> None:
                 elif error:
                     errors.append(error)
                     print(f"Skipped {error}")
+
+    try:
+        github_activity = collect_github_activity()
+    except Exception as error:
+        github_activity = {
+            "available": False,
+            "totalCommits": None,
+            "currentStreakDays": None,
+            "longestStreakDays": None,
+        }
+        print(f"GitHub activity metrics unavailable: {type(error).__name__}: {error}")
 
     scanned.sort(key=lambda item: item.get("characters", 0), reverse=True)
     owned_scanned = [item for item in scanned if item.get("relationship") == "owned"]
@@ -544,12 +749,15 @@ def main() -> None:
         "ownedTotals": category_totals(owned_scanned),
         "contributedTotals": category_totals(contributed_scanned),
         "languages": aggregate_languages(scanned),
+        "githubActivity": github_activity,
         "manualProjectEstimates": load_manual_project_estimates(),
         "repositories": scanned,
         "scanErrors": len(errors),
         "scanErrorDetails": errors,
     }
     STATS_JSON_PATH.write_text(json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    STATS_SVG_PATH.parent.mkdir(parents=True, exist_ok=True)
+    STATS_SVG_PATH.write_text(build_stats_svg(stats) + "\n", encoding="utf-8", newline="\n")
     if not README_PATH.exists():
         raise SystemExit(f"README not found: {README_PATH}")
     readme = README_PATH.read_text(encoding="utf-8")

@@ -7,6 +7,17 @@ on:
   pull_request:
     branches:
       - main
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - code-stats.json
+      - koi/koi.gif
+      - assets/profile/**
+      - .github/scripts/update_code_stats.py
+      - .github/scripts/test_profile_readme.py
+      - .github/workflows/profile-refresh.yml
 
 permissions:
   contents: write
@@ -17,7 +28,7 @@ concurrency:
 
 jobs:
   validate:
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -30,7 +41,7 @@ jobs:
         run: python -m unittest discover -s .github/scripts -p "test_*.py" -v
 
   refresh:
-    if: github.event_name != 'pull_request'
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -56,12 +67,12 @@ jobs:
       - name: Commit GitKoi and total stats together
         shell: bash
         run: |
-          git add koi/koi.gif README.md code-stats.json
+          git add koi/koi.gif README.md code-stats.json assets/profile/stats.svg
           if git diff --cached --quiet; then
             echo "GitKoi and total stats are already current."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet --message "chore(profile): refresh GitKoi and total stats"
+          git commit --quiet --message "chore(profile): refresh GitKoi and stats SVG"
           git push origin HEAD:main

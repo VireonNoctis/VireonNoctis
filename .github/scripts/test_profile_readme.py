@@ -25,27 +25,53 @@ class FrameworkDetectionTests(unittest.TestCase):
             self.assertEqual(update_code_stats.detect_frameworks(root), [])
             self.assertEqual(update_code_stats.language_for_path("app/page.tsx"), "TypeScript")
 
-    def test_renderer_outputs_only_compact_total_metrics(self):
-        stats = {
-            "generatedAt": "2026-11-29T00:20:00Z",
-            "totals": {
-                "repositories": 21, "ownedRepositories": 19, "contributorRepositories": 2,
-                "files": 3737, "lines": 826694, "characters": 35942253, "words": 3735994,
-                "stars": 3, "forks": 4, "failedRepositories": 0,
-            },
-            "repositories": [],
-        }
-        output = update_code_stats.build_readme_block(stats)
-        self.assertIn("MY TOTAL STATS", output)
-        self.assertIn("REPOSITORIES", output)
-        self.assertIn("FILES", output)
-        self.assertIn("826,694", output)
-        self.assertIn("35,942,253", output)
-        self.assertIn("3,735,994", output)
-        self.assertNotIn("2026-11-29", output)
+    def test_contribution_streaks_count_consecutive_active_days(self):
+        contribution_days = [
+            {"date": "2026-01-01", "contributionCount": 2},
+            {"date": "2026-01-02", "contributionCount": 1},
+            {"date": "2026-01-03", "contributionCount": 0},
+            {"date": "2026-01-04", "contributionCount": 1},
+            {"date": "2026-01-05", "contributionCount": 1},
+            {"date": "2026-01-06", "contributionCount": 1},
+            {"date": "2026-01-07", "contributionCount": 0},
+        ]
+        result = update_code_stats.calculate_contribution_streaks(
+            contribution_days,
+            today=update_code_stats.dt.date(2026, 1, 7),
+        )
+        self.assertEqual(result["currentStreakDays"], 3)
+        self.assertEqual(result["longestStreakDays"], 3)
+
+    def test_renderer_uses_one_daily_generated_stats_svg(self):
+        output = update_code_stats.build_readme_block({})
+        self.assertIn("assets/profile/stats.svg", output)
+        self.assertIn('alt="GitHub statistics"', output)
+        self.assertNotIn("<table", output)
         self.assertNotIn("owned /", output)
-        self.assertNotIn("repository-by-repository", output)
-        self.assertNotIn("<details>", output)
+
+    def test_stats_svg_contains_activity_and_language_metrics(self):
+        stats = {
+            "totals": {"repositories": 9, "lines": 1200},
+            "githubActivity": {
+                "available": True,
+                "totalCommits": 845,
+                "currentStreakDays": 4,
+                "longestStreakDays": 16,
+            },
+            "languages": [
+                {"language": "TypeScript", "lines": 900},
+                {"language": "Python", "lines": 300},
+            ],
+        }
+        output = update_code_stats.build_stats_svg(stats)
+        self.assertIn("TOTAL COMMITS", output)
+        self.assertIn(">845</text>", output)
+        self.assertIn("STREAK / DAYS", output)
+        self.assertIn("MAX STREAK / DAYS", output)
+        self.assertIn("TypeScript", output)
+        self.assertIn("Python", output)
+        self.assertNotIn("linearGradient", output)
+        self.assertNotIn("filter", output)
 
 
 

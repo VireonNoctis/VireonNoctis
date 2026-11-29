@@ -14,24 +14,18 @@
 
 ---
 
-## SELECTED WORK
+## PROJECTS
 
 <table>
-  <tr>
-    <td width="33%"><a href="https://github.com/VireonNoctis/Driftglass"><img src="assets/profile/work/driftglass.svg" width="100%" alt="Driftglass — software change evidence"/></a></td>
-    <td width="33%"><a href="https://github.com/VireonNoctis/SkillTether"><img src="assets/profile/work/skilltether.svg" width="100%" alt="SkillTether — skill validation and localization"/></a></td>
-    <td width="33%"><a href="https://github.com/VireonNoctis/PrivaCage"><img src="assets/profile/work/privacage.svg" width="100%" alt="PrivaCage — device privacy auditing"/></a></td>
-  </tr>
-  <tr>
-    <td width="33%"><a href="https://github.com/VireonNoctis/Moonbyte"><img src="assets/profile/work/moonbyte.svg" width="100%" alt="Moonbyte — Discord multiplayer arcade"/></a></td>
-    <td width="33%"><a href="https://github.com/VireonNoctis/Universe-Explorer"><img src="assets/profile/work/astra.svg" width="100%" alt="Astra — interactive astronomy explorer"/></a></td>
-    <td width="33%"><a href="https://github.com/VireonNoctis/vvd-reimagined"><img src="assets/profile/work/vvd.svg" width="100%" alt="VVD — worldbuilding and publishing"/></a></td>
-  </tr>
-  <tr>
-    <td width="33%"><a href="https://github.com/Kyerstorm/Lemegeton/tree/lemegeton-v3"><img src="assets/profile/work/lemegeton.svg" width="100%" alt="Lemegeton — Discord community and media discovery"/></a></td>
-    <td width="33%"><a href="https://loopapp.me"><img src="assets/profile/work/loop.svg" width="100%" alt="Loop — collaborative social platform"/></a></td>
-    <td width="33%"><a href="https://Lunarx.to"><img src="assets/profile/work/lunar.svg" width="100%" alt="Lunar — anime, manga and novels"/></a></td>
-  </tr>
+  <tr><td><a href="https://github.com/VireonNoctis/Driftglass"><img src="assets/profile/work/driftglass.svg" width="100%" alt="Driftglass project card"/></a></td></tr>
+  <tr><td><a href="https://github.com/VireonNoctis/SkillTether"><img src="assets/profile/work/skilltether.svg" width="100%" alt="SkillTether project card"/></a></td></tr>
+  <tr><td><a href="https://github.com/VireonNoctis/PrivaCage"><img src="assets/profile/work/privacage.svg" width="100%" alt="PrivaCage project card"/></a></td></tr>
+  <tr><td><a href="https://github.com/VireonNoctis/Moonbyte"><img src="assets/profile/work/moonbyte.svg" width="100%" alt="Moonbyte project card"/></a></td></tr>
+  <tr><td><a href="https://github.com/VireonNoctis/Universe-Explorer"><img src="assets/profile/work/astra.svg" width="100%" alt="Astra project card"/></a></td></tr>
+  <tr><td><a href="https://github.com/VireonNoctis/vvd-reimagined"><img src="assets/profile/work/vvd.svg" width="100%" alt="VVD project card"/></a></td></tr>
+  <tr><td><a href="https://github.com/Kyerstorm/Lemegeton/tree/lemegeton-v3"><img src="assets/profile/work/lemegeton.svg" width="100%" alt="Lemegeton project card"/></a></td></tr>
+  <tr><td><a href="https://loopapp.me"><img src="assets/profile/work/loop.svg" width="100%" alt="Loop project card"/></a></td></tr>
+  <tr><td><a href="https://Lunarx.to"><img src="assets/profile/work/lunar.svg" width="100%" alt="Lunar project card"/></a></td></tr>
 </table>
 
 ---
@@ -65,17 +59,9 @@
 ---
 
 <!-- AUTO-CODE-STATS:START -->
-<h3 align="center">MY TOTAL STATS</h3>
-<table align="center">
-  <tr>
-    <td align="center"><strong>REPOSITORIES</strong><br/>21</td>
-    <td align="center"><strong>FILES</strong><br/>3,737</td>
-    <td align="center"><strong>LINES</strong><br/>826,694</td>
-    <td align="center"><strong>CHARACTERS</strong><br/>35,942,253</td>
-    <td align="center"><strong>WORDS</strong><br/>3,735,994</td>
-    <td align="center"><strong>STARS / FORKS</strong><br/>3 / 4</td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/profile/stats.svg" width="100%" alt="GitHub statistics"/>
+</div>
 <!-- AUTO-CODE-STATS:END -->
 
 <div align="center">

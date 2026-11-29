@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-labelledby="title desc">
-<title id="title">Vireon</title>
-<desc id="desc">Products / Systems / Experiences. Monochrome design lover.</desc>
-<rect x="1" y="1" width="1198" height="302" rx="12" fill="#080808" stroke="#343434" stroke-width="1.5"/>
-<text x="600" y="142" text-anchor="middle" fill="#F5F5F5" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="12">VIREON</text>
-<path d="M442 177H758" stroke="#777777" stroke-width="1"/>
-<text x="600" y="221" text-anchor="middle" fill="#D6D6D6" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="4">PRODUCTS / SYSTEMS / EXPERIENCES</text>
-<text x="600" y="267" text-anchor="middle" fill="#888888" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4">MONOCHROME DESIGN LOVER</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="vireon-title vireon-desc">
+<title id="vireon-title">Vireon</title>
+<desc id="vireon-desc">Products, systems and experiences. Monochrome design lover.</desc>
+<rect x="4" y="4" width="1192" height="272" rx="8" fill="#101010" stroke="#383838" stroke-width="1"/>
+<text x="600" y="126" text-anchor="middle" fill="#F5F5F5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="108" font-weight="650" letter-spacing="10">VIREON</text>
+<path d="M436 156H764" fill="none" stroke="#555555" stroke-width="1"/>
+<text x="600" y="204" text-anchor="middle" fill="#D1D1D1" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="500" letter-spacing="3.5">PRODUCTS / SYSTEMS / EXPERIENCES</text>
+<text x="600" y="244" text-anchor="middle" fill="#A0A0A0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.8">MONOCHROME DESIGN LOVER</text>
 </svg>

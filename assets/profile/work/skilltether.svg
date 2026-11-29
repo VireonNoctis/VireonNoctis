@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="292" viewBox="0 0 480 292" role="img" aria-labelledby="title description">
-<title id="title">SkillTether</title>
-<desc id="description">Keeps meaning intact across skill validation and localization.</desc>
-<rect x="1" y="1" width="478" height="290" rx="18" fill="#080808" stroke="#3A3A3A" stroke-width="1.5"/>
-<g fill="none" stroke="#F2F2F2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="184" viewBox="0 0 1120 184" role="img" aria-labelledby="skilltether-title skilltether-desc">
+<title id="skilltether-title">SkillTether</title>
+<desc id="skilltether-desc">Validates reusable agent skills and keeps localization consistent.</desc>
+<rect x="4" y="4" width="1112" height="176" rx="8" fill="#111111" stroke="#383838" stroke-width="1"/>
+<text x="36" y="88" fill="#F4F4F4" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="600" letter-spacing="-.5">SkillTether</text>
+<text x="36" y="128" fill="#B8B8B8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="400">Validates reusable agent skills and keeps localization consistent.</text>
+<path d="M888 28V156" fill="none" stroke="#383838" stroke-width="1"/>
+<g transform="translate(936 28)" fill="none" stroke="#F0F0F0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
 
-<path d="M164 111L207 68H274L236 106H211L190 127L212 148H238L277 109"/>
-<path d="M316 128L273 171H206L244 133H269L290 112L268 91H242L203 130" stroke="#BDBDBD"/>
+<path d="M28 42L47 23H92L72 43H56L45 54L56 65H72L92 45"/>
+<path d="M100 88L81 107H36L56 87H72L83 76L72 65H56L36 85" stroke="#BEBEBE"/>
+
 </g>
-<path d="M42 211H438" stroke="#333333" stroke-width="1"/>
-<text x="240" y="246" text-anchor="middle" fill="#F4F4F4" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="3">SKILLTETHER</text>
-<text x="240" y="270" text-anchor="middle" fill="#AFAFAF" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing=".2">Keeps meaning intact across skill validation and localization.</text>
 </svg>
