@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title description">
+<title id="title">Lunar</title><desc id="description">A crescent moon lamp mark with a small star and understated base.</desc>
+<rect x="7" y="7" width="242" height="242" rx="30" fill="#090909" stroke="#393939" stroke-width="1.5"/>
+
+<path d="M165 48C113 50 72 93 72 145C72 181 94 204 128 208C91 189 82 143 106 103C119 81 140 63 165 48Z" fill="#F2F2F2"/>
+<path d="M174 61L180 78L197 84L180 90L174 107L168 90L151 84L168 78Z" fill="#F2F2F2"/>
+<path d="M136 112L141 125L154 130L141 135L136 148L131 135L118 130L131 125Z" fill="#AFAFAF"/>
+<path d="M62 192H194" stroke="#F2F2F2" stroke-width="10" stroke-linecap="square"/><path d="M82 214H174" stroke="#AFAFAF" stroke-width="8" stroke-linecap="square"/><path d="M100 232H156" stroke="#F2F2F2" stroke-width="7" stroke-linecap="square"/>
+</svg>

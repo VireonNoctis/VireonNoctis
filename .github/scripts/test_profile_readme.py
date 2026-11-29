@@ -25,37 +25,26 @@ class FrameworkDetectionTests(unittest.TestCase):
             self.assertEqual(update_code_stats.detect_frameworks(root), [])
             self.assertEqual(update_code_stats.language_for_path("app/page.tsx"), "TypeScript")
 
-    def test_renderer_uses_expandable_project_details_without_language_ranking(self):
+    def test_renderer_outputs_compact_total_stats_for_profile_header(self):
         stats = {
-            "generatedAt": "2026-11-01T00:00:00Z",
+            "generatedAt": "2026-11-29T00:20:00Z",
             "totals": {
-                "repositories": 1, "ownedRepositories": 1, "contributorRepositories": 0,
-                "files": 1, "lines": 10, "characters": 80, "words": 15,
-                "stars": 0, "forks": 0, "failedRepositories": 0,
+                "repositories": 21, "ownedRepositories": 19, "contributorRepositories": 2,
+                "files": 3644, "lines": 810725, "characters": 35886418, "words": 3670399,
+                "stars": 3, "forks": 4, "failedRepositories": 0,
             },
-            "repositories": [{
-                "name": "Website", "url": "https://github.com/example/site",
-                "relationship": "owned", "role": "Repository owner",
-                "files": 1, "lines": 10, "characters": 80,
-                "frameworks": ["Next.js"],
-                "languages": [{"language": "TypeScript", "files": 1, "lines": 10}],
-            }],
-            "manualProjectEstimates": [{
-                "name": "Lunar X",
-                "areas": [
-                    {"name": "Frontend", "stack": "Next.js", "lines": 10,
-                     "estimatedCharactersPerLine": 90, "characters": 900},
-                    {"name": "Backend", "stack": "Rust", "lines": 5},
-                ],
-            }],
+            "repositories": [],
         }
         output = update_code_stats.build_readme_block(stats)
-        self.assertIn("<details>", output)
-        self.assertIn("Next.js", output)
-        self.assertIn("TypeScript", output)
-        self.assertIn("Estimated characters", output)
-        self.assertNotIn("Largest language and format groups", output)
-        self.assertNotIn("Top languages", output)
+        self.assertIn("REPOSITORIES", output)
+        self.assertIn("TRACKED FILES", output)
+        self.assertIn("810,725", output)
+        self.assertIn("35,886,418", output)
+        self.assertIn("2026-11-29 UTC", output)
+        self.assertIn("19 owned / 2 contributed", output)
+        self.assertNotIn("<details>", output)
+        self.assertNotIn("Repository footprint", output)
+
 
 
 if __name__ == "__main__":

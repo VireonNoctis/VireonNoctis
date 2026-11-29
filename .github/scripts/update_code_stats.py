@@ -466,101 +466,34 @@ def markdown_cell(value: object) -> str:
 
 
 def build_readme_block(stats: dict) -> str:
-    """Render compact totals with expandable per-project detail and separate estimates."""
+    """Render a compact, daily-updated total-stats strip for the profile header."""
     totals = stats["totals"]
     generated_date = (stats.get("generatedAt") or "")[:10] or "date unavailable"
-    repositories = sorted(
-        stats.get("repositories", []),
-        key=lambda item: (item.get("relationship") != "contributor", item.get("name", "").lower()),
-    )
-    rows = [
-        f"**Snapshot: {generated_date} UTC** · {number(totals['repositories'])} public repositories "
-        f"({number(totals['ownedRepositories'])} owned, {number(totals['contributorRepositories'])} contributed).",
-        "",
-        "| Repositories | Tracked files | Lines | Characters | Words | Stars / forks |",
-        "| ---: | ---: | ---: | ---: | ---: | ---: |",
-        "| " + " | ".join(number(totals[key]) for key in (
-            "repositories", "files", "lines", "characters", "words"
-        )) + " | " + number(totals["stars"]) + " / " + number(totals["forks"]) + " |",
-        "",
-        "<details>",
-        f"<summary><strong>Repository footprint</strong> · {number(len(repositories))} expandable project records</summary>",
-        "",
+    values = [
+        ("REPOSITORIES", totals.get("repositories", 0)),
+        ("TRACKED FILES", totals.get("files", 0)),
+        ("LINES", totals.get("lines", 0)),
+        ("CHARACTERS", totals.get("characters", 0)),
+        ("WORDS", totals.get("words", 0)),
+        ("STARS / FORKS", f"{number(int(totals.get('stars', 0)))} / {number(int(totals.get('forks', 0)))}"),
     ]
-
-    for project in repositories:
-        name = markdown_cell(project.get("name", "Repository"))
-        url = str(project.get("url", ""))
-        relation = "Contributor project" if project.get("relationship") == "contributor" else "Owned project"
-        role = markdown_cell(project.get("role", ""))
-        rows.extend([
-            f"<details><summary><strong>{name}</strong> · {number(project.get('lines', 0))} lines · "
-            f"{number(project.get('files', 0))} files</summary>",
-            "",
-        ])
-        rows.append(f"[Open repository]({url}) · {relation}" if url else relation)
-        if role and project.get("relationship") == "contributor":
-            rows.append(f"**Contribution:** {role}")
-        frameworks = project.get("frameworks", [])
-        if frameworks:
-            rows.append("**Detected frameworks:** " + " · ".join(markdown_cell(item) for item in frameworks))
-        languages = sorted(project.get("languages", []), key=lambda item: item.get("lines", 0), reverse=True)
-        if languages:
-            rows.extend(["", "| Source language / format | Lines | Files |", "| --- | ---: | ---: |"])
-            for language in languages:
-                rows.append(
-                    "| " + markdown_cell(language.get("language", "Other")) + " | "
-                    + number(int(language.get("lines", 0))) + " | "
-                    + number(int(language.get("files", 0))) + " |"
-                )
-        rows.extend(["", "</details>", ""])
-    rows.extend(["</details>", ""])
-
-    for estimate in stats.get("manualProjectEstimates", []):
-        areas = estimate.get("areas", [])
-        total_lines = sum(int(area.get("lines", 0)) for area in areas)
-        known_character_areas = [
-            area for area in areas
-            if isinstance(area.get("characters"), int) and area["characters"] >= 0
-        ]
-        known_characters = sum(int(area["characters"]) for area in known_character_areas)
-        rows.extend([
-            "<details>",
-            f"<summary><strong>{markdown_cell(estimate.get('name', 'Project estimates'))}</strong> · "
-            f"{number(total_lines)} supplied lines</summary>",
-            "",
-            "| Area | Stack / framework | Lines | Estimated characters |",
-            "| --- | --- | ---: | ---: |",
-        ])
-        for area in areas:
-            characters = area.get("characters")
-            character_text = "≈ " + number(int(characters)) if isinstance(characters, int) else "—"
-            rows.append(
-                "| " + markdown_cell(area.get("name", "Area")) + " | "
-                + markdown_cell(area.get("stack", "Unspecified")) + " | "
-                + number(int(area.get("lines", 0))) + " | " + character_text + " |"
-            )
-        rows.extend([
-            "",
-            f"**Character estimate subtotal:** ≈ {number(known_characters)} across "
-            f"{len(known_character_areas)} areas with supplied character-per-line assumptions.",
-            "",
-            "_Other areas remain line-count-only until a character estimate is supplied. These are estimates, not scanned counts._",
-            "",
-            "</details>",
-            "",
-        ])
-
-    rows.extend([
-        "_Source: [machine-readable snapshot](code-stats.json). Repository totals cover tracked source, configuration, and documentation. "
-        "Build/dependency output, lockfiles, binaries, generated directories, and files over 1 MB are excluded. "
-        "Framework detection is reported separately from source-language classification: .ts and .tsx remain TypeScript files; "
-        "Next.js is shown as a detected framework._",
-    ])
+    cells = [
+        f'<td align="center"><strong>{label}</strong><br/>{number(value) if isinstance(value, int) else value}</td>'
+        for label, value in values
+    ]
+    owned = number(int(totals.get("ownedRepositories", 0)))
+    contributed = number(int(totals.get("contributorRepositories", 0)))
+    rows = [
+        '<table align="center">',
+        "  <tr>",
+        "    " + "".join(cells),
+        "  </tr>",
+        "</table>",
+        "",
+        f'<p align="center"><sub>Snapshot: {generated_date} UTC · {owned} owned / {contributed} contributed · repository-wide totals, not authorship totals.</sub></p>',
+    ]
     if stats.get("scanErrors"):
-        rows.append(f"_Scan note: {number(stats['scanErrors'])} repository scan(s) could not be completed in this snapshot._")
-    if stats.get("discoveryWarning"):
-        rows.append(f"_Contributor discovery note: {markdown_cell(stats['discoveryWarning'])}_")
+        rows.append(f'<p align="center"><sub>{number(int(stats["scanErrors"]))} repository scan(s) were unavailable in this snapshot.</sub></p>')
     return "\n".join(rows)
 
 def main() -> None:

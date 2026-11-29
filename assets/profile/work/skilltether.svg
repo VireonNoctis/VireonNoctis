@@ -1,25 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="204" viewBox="0 0 640 204">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080808"/><stop offset="1" stop-color="#1b1b1b"/></linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-</defs>
-<rect width="640" height="204" rx="12" fill="url(#bg)"/>
-<rect width="640" height="204" rx="12" fill="url(#grid)"/>
-<rect x="1" y="1" width="638" height="202" rx="11" fill="none" stroke="#555" stroke-opacity=".62"/>
-<path d="M28 166H612" stroke="url(#line)" stroke-width="1"/>
-<g font-family="Arial, Helvetica, sans-serif">
-  <text x="32" y="36" fill="#898989" font-size="10" letter-spacing="3">08  /  LANGUAGE</text>
-  <text x="30" y="112" fill="#f2f2f2" font-size="32" font-weight="700" letter-spacing="0">SKILLTETHER</text>
-  <text x="33" y="140" fill="#a8a8a8" font-size="11" letter-spacing="1.15">LOCAL-FIRST  /  VALIDATION  /  LOCALIZATION</text>
-  <text x="33" y="183" fill="#737373" font-size="9" letter-spacing="2">VIREON NOCTIS  /  OPEN PROJECT</text>
-</g>
-<g transform="translate(455 22)" fill="none" stroke="#e4e4e4" stroke-width="1.2" stroke-opacity=".75">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title description">
+<title id="title">SkillTether</title><desc id="description">Interlocking links form a continuous S-shaped tether.</desc>
+<rect x="7" y="7" width="242" height="242" rx="30" fill="#090909" stroke="#393939" stroke-width="1.5"/>
 
-  <path d="M26 38H80L101 60H158M26 121H70L93 99H158"/>
-  <rect x="21" y="25" width="26" height="26" rx="5"/><rect x="144" y="47" width="26" height="26" rx="5"/>
-  <rect x="21" y="108" width="26" height="26" rx="5"/><rect x="144" y="86" width="26" height="26" rx="5"/>
-  <circle cx="92" cy="80" r="19"/><path d="M84 80H100M92 72V88" stroke-width="2"/>
-
-</g>
+<path d="M63 93L103 53H188L151 91H111L91 111L111 131H150L188 93" fill="none" stroke="#F3F3F3" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M193 163L153 203H68L105 165H145L165 145L145 125H106L68 163" fill="none" stroke="#AFAFAF" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
 </svg>

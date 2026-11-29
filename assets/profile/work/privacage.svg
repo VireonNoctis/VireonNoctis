@@ -1,24 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="204" viewBox="0 0 640 204">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080808"/><stop offset="1" stop-color="#1b1b1b"/></linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-</defs>
-<rect width="640" height="204" rx="12" fill="url(#bg)"/>
-<rect width="640" height="204" rx="12" fill="url(#grid)"/>
-<rect x="1" y="1" width="638" height="202" rx="11" fill="none" stroke="#555" stroke-opacity=".62"/>
-<path d="M28 166H612" stroke="url(#line)" stroke-width="1"/>
-<g font-family="Arial, Helvetica, sans-serif">
-  <text x="32" y="36" fill="#898989" font-size="10" letter-spacing="3">03  /  PRIVACY</text>
-  <text x="30" y="112" fill="#f2f2f2" font-size="36" font-weight="700" letter-spacing="1">PRIVACAGE</text>
-  <text x="33" y="140" fill="#a8a8a8" font-size="11" letter-spacing="1.15">LOCAL-FIRST  /  DEVICE PRIVACY AUDITING</text>
-  <text x="33" y="183" fill="#737373" font-size="9" letter-spacing="2">VIREON NOCTIS  /  OPEN PROJECT</text>
-</g>
-<g transform="translate(455 22)" fill="none" stroke="#e4e4e4" stroke-width="1.2" stroke-opacity=".75">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title description">
+<title id="title">PrivaCage</title><desc id="description">A minimal padlock symbol for local-first privacy auditing.</desc>
+<rect x="7" y="7" width="242" height="242" rx="30" fill="#090909" stroke="#393939" stroke-width="1.5"/>
 
-  <path d="M91 15L151 38V82C151 119 126 145 91 161C56 145 31 119 31 82V38L91 15Z"/>
-  <path d="M91 35L133 51V82C133 108 116 127 91 140C66 127 49 108 49 82V51L91 35Z" opacity=".55"/>
-  <path d="M70 87L85 102L115 68" stroke-width="2"/>
-
-</g>
+<path d="M83 112V86A45 45 0 0 1 173 86V112" fill="none" stroke="#F2F2F2" stroke-width="12" stroke-linecap="round"/>
+<rect x="57" y="106" width="142" height="112" rx="12" fill="none" stroke="#F2F2F2" stroke-width="12"/>
+<circle cx="128" cy="153" r="10" fill="#F2F2F2"/><path d="M128 163V188" stroke="#F2F2F2" stroke-width="10" stroke-linecap="round"/>
 </svg>
