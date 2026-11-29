@@ -466,12 +466,11 @@ def markdown_cell(value: object) -> str:
 
 
 def build_readme_block(stats: dict) -> str:
-    """Render a compact, daily-updated total-stats strip for the profile header."""
+    """Render only the user's total metrics; omit repository-by-repository prose."""
     totals = stats["totals"]
-    generated_date = (stats.get("generatedAt") or "")[:10] or "date unavailable"
     values = [
         ("REPOSITORIES", totals.get("repositories", 0)),
-        ("TRACKED FILES", totals.get("files", 0)),
+        ("FILES", totals.get("files", 0)),
         ("LINES", totals.get("lines", 0)),
         ("CHARACTERS", totals.get("characters", 0)),
         ("WORDS", totals.get("words", 0)),
@@ -481,20 +480,12 @@ def build_readme_block(stats: dict) -> str:
         f'<td align="center"><strong>{label}</strong><br/>{number(value) if isinstance(value, int) else value}</td>'
         for label, value in values
     ]
-    owned = number(int(totals.get("ownedRepositories", 0)))
-    contributed = number(int(totals.get("contributorRepositories", 0)))
-    rows = [
+    return "\n".join([
+        '<h3 align="center">MY TOTAL STATS</h3>',
         '<table align="center">',
-        "  <tr>",
-        "    " + "".join(cells),
-        "  </tr>",
-        "</table>",
-        "",
-        f'<p align="center"><sub>Snapshot: {generated_date} UTC · {owned} owned / {contributed} contributed · repository-wide totals, not authorship totals.</sub></p>',
-    ]
-    if stats.get("scanErrors"):
-        rows.append(f'<p align="center"><sub>{number(int(stats["scanErrors"]))} repository scan(s) were unavailable in this snapshot.</sub></p>')
-    return "\n".join(rows)
+        '  <tr>' + "".join(cells) + '</tr>',
+        '</table>',
+    ])
 
 def main() -> None:
     if not TOKEN:

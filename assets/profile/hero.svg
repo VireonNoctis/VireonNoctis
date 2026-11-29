@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Vireon</title><desc id="desc">Products, systems and experiences. Monochrome design lover.</desc>
-<rect width="1200" height="300" rx="8" fill="#080808"/>
-<text x="600" y="130" text-anchor="middle" fill="#F5F5F5" font-family="Arial,Helvetica,sans-serif" font-size="112" font-weight="700" letter-spacing="13">VIREON</text>
-<path d="M430 165H770" stroke="#777" stroke-width="1"/>
-<text x="600" y="211" text-anchor="middle" fill="#D0D0D0" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="4">PRODUCTS / SYSTEMS / EXPERIENCES</text>
-<text x="600" y="253" text-anchor="middle" fill="#888" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="4">MONOCHROME DESIGN LOVER</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-labelledby="title desc">
+<title id="title">Vireon</title>
+<desc id="desc">Products / Systems / Experiences. Monochrome design lover.</desc>
+<rect x="1" y="1" width="1198" height="302" rx="12" fill="#080808" stroke="#343434" stroke-width="1.5"/>
+<text x="600" y="142" text-anchor="middle" fill="#F5F5F5" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="12">VIREON</text>
+<path d="M442 177H758" stroke="#777777" stroke-width="1"/>
+<text x="600" y="221" text-anchor="middle" fill="#D6D6D6" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="4">PRODUCTS / SYSTEMS / EXPERIENCES</text>
+<text x="600" y="267" text-anchor="middle" fill="#888888" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4">MONOCHROME DESIGN LOVER</text>
 </svg>

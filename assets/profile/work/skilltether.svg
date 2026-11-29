@@ -1,7 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title description">
-<title id="title">SkillTether</title><desc id="description">Interlocking links form a continuous S-shaped tether.</desc>
-<rect x="7" y="7" width="242" height="242" rx="30" fill="#090909" stroke="#393939" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="292" viewBox="0 0 480 292" role="img" aria-labelledby="title description">
+<title id="title">SkillTether</title>
+<desc id="description">Keeps meaning intact across skill validation and localization.</desc>
+<rect x="1" y="1" width="478" height="290" rx="18" fill="#080808" stroke="#3A3A3A" stroke-width="1.5"/>
+<g fill="none" stroke="#F2F2F2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
 
-<path d="M63 93L103 53H188L151 91H111L91 111L111 131H150L188 93" fill="none" stroke="#F3F3F3" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
-<path d="M193 163L153 203H68L105 165H145L165 145L145 125H106L68 163" fill="none" stroke="#AFAFAF" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter"/>
+<path d="M164 111L207 68H274L236 106H211L190 127L212 148H238L277 109"/>
+<path d="M316 128L273 171H206L244 133H269L290 112L268 91H242L203 130" stroke="#BDBDBD"/>
+</g>
+<path d="M42 211H438" stroke="#333333" stroke-width="1"/>
+<text x="240" y="246" text-anchor="middle" fill="#F4F4F4" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="3">SKILLTETHER</text>
+<text x="240" y="270" text-anchor="middle" fill="#AFAFAF" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing=".2">Keeps meaning intact across skill validation and localization.</text>
 </svg>

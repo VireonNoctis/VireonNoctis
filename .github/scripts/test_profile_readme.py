@@ -25,25 +25,27 @@ class FrameworkDetectionTests(unittest.TestCase):
             self.assertEqual(update_code_stats.detect_frameworks(root), [])
             self.assertEqual(update_code_stats.language_for_path("app/page.tsx"), "TypeScript")
 
-    def test_renderer_outputs_compact_total_stats_for_profile_header(self):
+    def test_renderer_outputs_only_compact_total_metrics(self):
         stats = {
             "generatedAt": "2026-11-29T00:20:00Z",
             "totals": {
                 "repositories": 21, "ownedRepositories": 19, "contributorRepositories": 2,
-                "files": 3644, "lines": 810725, "characters": 35886418, "words": 3670399,
+                "files": 3737, "lines": 826694, "characters": 35942253, "words": 3735994,
                 "stars": 3, "forks": 4, "failedRepositories": 0,
             },
             "repositories": [],
         }
         output = update_code_stats.build_readme_block(stats)
+        self.assertIn("MY TOTAL STATS", output)
         self.assertIn("REPOSITORIES", output)
-        self.assertIn("TRACKED FILES", output)
-        self.assertIn("810,725", output)
-        self.assertIn("35,886,418", output)
-        self.assertIn("2026-11-29 UTC", output)
-        self.assertIn("19 owned / 2 contributed", output)
+        self.assertIn("FILES", output)
+        self.assertIn("826,694", output)
+        self.assertIn("35,942,253", output)
+        self.assertIn("3,735,994", output)
+        self.assertNotIn("2026-11-29", output)
+        self.assertNotIn("owned /", output)
+        self.assertNotIn("repository-by-repository", output)
         self.assertNotIn("<details>", output)
-        self.assertNotIn("Repository footprint", output)
 
 
 

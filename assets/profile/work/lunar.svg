@@ -1,9 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title description">
-<title id="title">Lunar</title><desc id="description">A crescent moon lamp mark with a small star and understated base.</desc>
-<rect x="7" y="7" width="242" height="242" rx="30" fill="#090909" stroke="#393939" stroke-width="1.5"/>
-
-<path d="M165 48C113 50 72 93 72 145C72 181 94 204 128 208C91 189 82 143 106 103C119 81 140 63 165 48Z" fill="#F2F2F2"/>
-<path d="M174 61L180 78L197 84L180 90L174 107L168 90L151 84L168 78Z" fill="#F2F2F2"/>
-<path d="M136 112L141 125L154 130L141 135L136 148L131 135L118 130L131 125Z" fill="#AFAFAF"/>
-<path d="M62 192H194" stroke="#F2F2F2" stroke-width="10" stroke-linecap="square"/><path d="M82 214H174" stroke="#AFAFAF" stroke-width="8" stroke-linecap="square"/><path d="M100 232H156" stroke="#F2F2F2" stroke-width="7" stroke-linecap="square"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="292" viewBox="0 0 480 292" role="img" aria-labelledby="title description">
+<title id="title">Lunar</title><desc id="description">Anime, manga and novels for the community.</desc>
+<rect x="1" y="1" width="478" height="290" rx="18" fill="#080808" stroke="#3A3A3A" stroke-width="1.5"/>
+<circle cx="221" cy="126" r="59" fill="#F2F2F2"/>
+<circle cx="247" cy="104" r="59" fill="#080808"/>
+<path d="M302 61L310 82L331 90L310 98L302 119L294 98L273 90L294 82Z" fill="#F2F2F2"/>
+<path d="M270 118L275 132L289 137L275 142L270 156L265 142L251 137L265 132Z" fill="#AFAFAF"/>
+<path d="M165 183H315" stroke="#F2F2F2" stroke-width="7" stroke-linecap="square"/>
+<path d="M191 199H289" stroke="#AFAFAF" stroke-width="6" stroke-linecap="square"/>
+<path d="M42 211H438" stroke="#333333" stroke-width="1"/>
+<text x="240" y="246" text-anchor="middle" fill="#F4F4F4" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="3">LUNAR</text>
+<text x="240" y="270" text-anchor="middle" fill="#AFAFAF" font-family="Arial, Helvetica, sans-serif" font-size="12">Anime, manga and novels for the community.</text>
 </svg>
