@@ -1,32 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="416" viewBox="0 0 1120 416" role="img" aria-labelledby="profile-stats-title profile-stats-desc">
-<title id="profile-stats-title">GitHub statistics</title>
-<desc id="profile-stats-desc">Total commits, current and longest contribution streaks, and the most used programming languages.</desc>
-<rect x="4" y="4" width="1112" height="408" rx="8" fill="#111111" stroke="#383838" stroke-width="1"/>
-<text x="36" y="36" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2">GITHUB / ACTIVITY</text>
-<path d="M36 56H1084" stroke="#383838" stroke-width="1"/>
-<path d="M372 76V168M744 76V168" stroke="#383838" stroke-width="1"/>
-<text x="36" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">TOTAL COMMITS</text>
-<text x="36" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">—</text>
-<text x="404" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">CONTRIBUTION STREAK / DAYS</text>
-<text x="404" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">—</text>
-<text x="776" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">MAX STREAK / DAYS</text>
-<text x="776" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">—</text>
-<path d="M36 192H1084" stroke="#383838" stroke-width="1"/>
-<text x="36" y="228" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">MOST USED LANGUAGES</text>
-<text x="36" y="272" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">TypeScript</text>
-<rect x="256" y="260" width="640" height="8" rx="4" fill="#282828"/>
-<rect x="256" y="260" width="640" height="8" rx="4" fill="#E8E8E8"/>
-<text x="1084" y="272" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">399,977</text>
-<text x="36" y="308" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">Python</text>
-<rect x="256" y="296" width="640" height="8" rx="4" fill="#282828"/>
-<rect x="256" y="296" width="160" height="8" rx="4" fill="#E8E8E8"/>
-<text x="1084" y="308" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">99,941</text>
-<text x="36" y="344" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">SQL</text>
-<rect x="256" y="332" width="640" height="8" rx="4" fill="#282828"/>
-<rect x="256" y="332" width="64" height="8" rx="4" fill="#E8E8E8"/>
-<text x="1084" y="344" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">40,502</text>
-<text x="36" y="380" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">Rust</text>
-<rect x="256" y="368" width="640" height="8" rx="4" fill="#282828"/>
-<rect x="256" y="368" width="64" height="8" rx="4" fill="#E8E8E8"/>
-<text x="1084" y="380" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">40,152</text>
+  <title id="profile-stats-title">GitHub statistics</title>
+  <desc id="profile-stats-desc">Total commits, current and longest contribution streaks, and the most used programming languages.</desc>
+  <rect x="1" y="1" width="1118" height="414" rx="8" fill="#111111" stroke="#383838" stroke-width="1"/>
+  <text x="36" y="36" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2">GITHUB / ACTIVITY</text>
+  <path d="M36 56H1084" stroke="#383838" stroke-width="1"/>
+  <path d="M372 76V168M744 76V168" stroke="#383838" stroke-width="1"/>
+  <text x="36" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">TOTAL COMMITS</text>
+  <text x="36" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">2,295</text>
+  <text x="404" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">STREAK / DAYS</text>
+  <text x="404" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">9</text>
+  <text x="776" y="96" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">MAX STREAK / DAYS</text>
+  <text x="776" y="154" fill="#F4F4F4" font-family="system-ui, sans-serif" font-size="46" font-weight="600">29</text>
+  <path d="M36 192H1084" stroke="#383838" stroke-width="1"/>
+  <text x="36" y="228" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.6">MOST USED LANGUAGES</text>
+  <text x="36" y="264" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">TypeScript</text>
+  <rect x="256" y="252" width="640" height="8" rx="4" fill="#282828"/>
+  <rect x="256" y="252" width="640" height="8" rx="4" fill="#E8E8E8"/>
+  <text x="1084" y="264" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">399,891</text>
+  <text x="36" y="300" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">Python</text>
+  <rect x="256" y="288" width="640" height="8" rx="4" fill="#282828"/>
+  <rect x="256" y="288" width="160" height="8" rx="4" fill="#E8E8E8"/>
+  <text x="1084" y="300" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">100,168</text>
+  <text x="36" y="336" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">SQL</text>
+  <rect x="256" y="324" width="640" height="8" rx="4" fill="#282828"/>
+  <rect x="256" y="324" width="64" height="8" rx="4" fill="#E8E8E8"/>
+  <text x="1084" y="336" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">40,502</text>
+  <text x="36" y="372" fill="#E8E8E8" font-family="system-ui, sans-serif" font-size="13">Rust</text>
+  <rect x="256" y="360" width="640" height="8" rx="4" fill="#282828"/>
+  <rect x="256" y="360" width="64" height="8" rx="4" fill="#E8E8E8"/>
+  <text x="1084" y="372" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">40,152</text>
+  <path d="M36 392H1084" stroke="#383838" stroke-width="1"/>
+  <text x="36" y="408" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2">REPOSITORIES  21</text>
+  <text x="1084" y="408" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.2">SOURCE LINES  826,739</text>
 </svg>

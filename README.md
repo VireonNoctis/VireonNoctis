@@ -60,7 +60,7 @@
 
 <!-- AUTO-CODE-STATS:START -->
 <div align="center">
-  <img src="assets/profile/stats.svg" width="100%" alt="GitHub statistics"/>
+  <img src="assets/profile/stats.svg" width="100%" alt="GitHub statistics" />
 </div>
 <!-- AUTO-CODE-STATS:END -->
 
