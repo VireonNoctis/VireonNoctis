@@ -1,31 +1,31 @@
 {
   "schemaVersion": 4,
   "owner": "VireonNoctis",
-  "generatedAt": "2026-11-30T08:29:36Z",
+  "generatedAt": "2026-12-01T16:10:12Z",
   "scope": "Current default-branch snapshots of eligible public repositories owned by VireonNoctis plus public external repositories explicitly listed as contributor projects or discovered through commits attributed to the GitHub login. Counts cover tracked text-based source, configuration, and documentation; dependency/build/generated directories, lockfiles, binary files, and files over 1 MB are excluded. These repository-wide footprint totals are not line-by-line authorship attribution. Language counts follow tracked file extensions; detected frameworks are stored separately; manually supplied project estimates are kept separate from repository scans.",
   "discoveryWarning": null,
   "totals": {
-    "files": 3762,
-    "lines": 826739,
-    "nonblankLines": 748835,
-    "characters": 35940831,
-    "words": 3782613,
+    "files": 3854,
+    "lines": 832535,
+    "nonblankLines": 753375,
+    "characters": 36739061,
+    "words": 3826807,
     "stars": 3,
     "forks": 4,
-    "repositories": 21,
-    "ownedRepositories": 19,
+    "repositories": 22,
+    "ownedRepositories": 20,
     "contributorRepositories": 2,
     "failedRepositories": 1
   },
   "ownedTotals": {
-    "files": 3091,
-    "lines": 612186,
-    "nonblankLines": 556128,
-    "characters": 26813151,
-    "words": 2948694,
+    "files": 3183,
+    "lines": 617982,
+    "nonblankLines": 560668,
+    "characters": 27611381,
+    "words": 2992888,
     "stars": 2,
     "forks": 1,
-    "repositories": 19
+    "repositories": 20
   },
   "contributedTotals": {
     "files": 671,
@@ -41,74 +41,74 @@
     {
       "language": "TypeScript",
       "files": 2063,
-      "lines": 399891,
-      "nonblankLines": 366150,
-      "characters": 14697147,
-      "words": 1439574
+      "lines": 400574,
+      "nonblankLines": 366782,
+      "characters": 14728184,
+      "words": 1441844
     },
     {
       "language": "Python",
-      "files": 227,
-      "lines": 100168,
-      "nonblankLines": 86684,
-      "characters": 4289943,
-      "words": 368716
+      "files": 230,
+      "lines": 100775,
+      "nonblankLines": 87217,
+      "characters": 4311979,
+      "words": 370554
     },
     {
       "language": "Markdown",
-      "files": 334,
-      "lines": 85845,
-      "nonblankLines": 75559,
-      "characters": 7054532,
-      "words": 1026261
+      "files": 380,
+      "lines": 90276,
+      "nonblankLines": 78788,
+      "characters": 7337297,
+      "words": 1066121
     },
     {
       "language": "SQL",
       "files": 235,
-      "lines": 40502,
-      "nonblankLines": 36061,
-      "characters": 1626596,
-      "words": 184934
+      "lines": 40551,
+      "nonblankLines": 36105,
+      "characters": 1628548,
+      "words": 185169
     },
     {
       "language": "Rust",
-      "files": 78,
-      "lines": 40152,
-      "nonblankLines": 37362,
-      "characters": 1437050,
-      "words": 111754
+      "files": 75,
+      "lines": 37040,
+      "nonblankLines": 34493,
+      "characters": 1324186,
+      "words": 102520
     },
     {
       "language": "JSON",
-      "files": 82,
-      "lines": 36096,
-      "nonblankLines": 36096,
-      "characters": 1184489,
-      "words": 109889
+      "files": 94,
+      "lines": 36760,
+      "nonblankLines": 36760,
+      "characters": 1200835,
+      "words": 111036
     },
     {
       "language": "Kotlin",
-      "files": 113,
-      "lines": 26118,
-      "nonblankLines": 24106,
-      "characters": 1136554,
-      "words": 90404
+      "files": 117,
+      "lines": 26245,
+      "nonblankLines": 24219,
+      "characters": 1141082,
+      "words": 90769
     },
     {
       "language": "CSS",
-      "files": 48,
-      "lines": 22858,
-      "nonblankLines": 20361,
-      "characters": 857975,
-      "words": 90652
+      "files": 51,
+      "lines": 24379,
+      "nonblankLines": 21790,
+      "characters": 900171,
+      "words": 94456
     },
     {
       "language": "Batch",
-      "files": 5,
-      "lines": 20662,
-      "nonblankLines": 17172,
-      "characters": 762184,
-      "words": 68841
+      "files": 6,
+      "lines": 20774,
+      "nonblankLines": 17265,
+      "characters": 766848,
+      "words": 69300
     },
     {
       "language": "JavaScript",
@@ -144,11 +144,11 @@
     },
     {
       "language": "YAML",
-      "files": 67,
-      "lines": 3465,
-      "nonblankLines": 3198,
-      "characters": 109605,
-      "words": 9930
+      "files": 74,
+      "lines": 3815,
+      "nonblankLines": 3516,
+      "characters": 120702,
+      "words": 10990
     },
     {
       "language": "Plain text",
@@ -175,36 +175,28 @@
       "words": 11742
     },
     {
+      "language": "SVG",
+      "files": 187,
+      "lines": 1137,
+      "nonblankLines": 1061,
+      "characters": 754914,
+      "words": 63104
+    },
+    {
       "language": "Git config",
-      "files": 20,
-      "lines": 953,
-      "nonblankLines": 828,
-      "characters": 11027,
-      "words": 1437
+      "files": 23,
+      "lines": 994,
+      "nonblankLines": 867,
+      "characters": 11580,
+      "words": 1507
     },
     {
       "language": "HTML",
-      "files": 9,
-      "lines": 897,
-      "nonblankLines": 872,
-      "characters": 46133,
-      "words": 3945
-    },
-    {
-      "language": "SVG",
-      "files": 182,
-      "lines": 787,
-      "nonblankLines": 733,
-      "characters": 723699,
-      "words": 60434
-    },
-    {
-      "language": "Vue",
-      "files": 12,
-      "lines": 773,
-      "nonblankLines": 711,
-      "characters": 31351,
-      "words": 2598
+      "files": 11,
+      "lines": 952,
+      "nonblankLines": 926,
+      "characters": 513716,
+      "words": 4163
     },
     {
       "language": "Shell",
@@ -215,6 +207,22 @@
       "words": 2645
     },
     {
+      "language": "Vue",
+      "files": 12,
+      "lines": 582,
+      "nonblankLines": 540,
+      "characters": 22650,
+      "words": 1826
+    },
+    {
+      "language": "XML",
+      "files": 23,
+      "lines": 517,
+      "nonblankLines": 506,
+      "characters": 21183,
+      "words": 883
+    },
+    {
       "language": "Swift",
       "files": 6,
       "lines": 504,
@@ -223,28 +231,20 @@
       "words": 1577
     },
     {
-      "language": "XML",
-      "files": 18,
-      "lines": 442,
-      "nonblankLines": 431,
-      "characters": 18115,
-      "words": 742
-    },
-    {
       "language": "Environment config",
-      "files": 11,
-      "lines": 419,
-      "nonblankLines": 375,
-      "characters": 15736,
-      "words": 1457
+      "files": 12,
+      "lines": 422,
+      "nonblankLines": 378,
+      "characters": 15957,
+      "words": 1499
     },
     {
       "language": "TOML",
       "files": 26,
-      "lines": 395,
-      "nonblankLines": 355,
-      "characters": 10738,
-      "words": 1602
+      "lines": 391,
+      "nonblankLines": 351,
+      "characters": 10530,
+      "words": 1570
     },
     {
       "language": "Terraform (HCL)",
@@ -271,20 +271,20 @@
       "words": 333
     },
     {
+      "language": "EditorConfig",
+      "files": 5,
+      "lines": 105,
+      "nonblankLines": 80,
+      "characters": 1275,
+      "words": 190
+    },
+    {
       "language": "Config",
       "files": 3,
       "lines": 86,
       "nonblankLines": 76,
       "characters": 2842,
       "words": 214
-    },
-    {
-      "language": "EditorConfig",
-      "files": 4,
-      "lines": 84,
-      "nonblankLines": 64,
-      "characters": 1020,
-      "words": 152
     },
     {
       "language": "Java",
@@ -295,20 +295,20 @@
       "words": 115
     },
     {
+      "language": "Properties",
+      "files": 5,
+      "lines": 45,
+      "nonblankLines": 40,
+      "characters": 1815,
+      "words": 153
+    },
+    {
       "language": "Docker config",
       "files": 3,
       "lines": 34,
       "nonblankLines": 34,
       "characters": 291,
       "words": 34
-    },
-    {
-      "language": "Properties",
-      "files": 3,
-      "lines": 31,
-      "nonblankLines": 26,
-      "characters": 1328,
-      "words": 138
     },
     {
       "language": "Go module",
@@ -329,8 +329,8 @@
   ],
   "githubActivity": {
     "available": true,
-    "totalCommits": 2295,
-    "currentStreakDays": 9,
+    "totalCommits": 2366,
+    "currentStreakDays": 10,
     "longestStreakDays": 29,
     "streakBasis": "GitHub contribution calendar"
   },
@@ -550,71 +550,52 @@
       "relationship": "owned",
       "role": "Repository owner",
       "contributionNote": "Repository owned by the account.",
-      "frameworks": [
-        "Next.js",
-        "React"
-      ],
-      "files": 73,
-      "lines": 77971,
-      "nonblankLines": 75852,
-      "characters": 5409242,
-      "words": 755981,
+      "frameworks": [],
+      "files": 54,
+      "lines": 72604,
+      "nonblankLines": 70978,
+      "characters": 5192157,
+      "words": 735055,
       "languages": [
         {
           "language": "Markdown",
-          "files": 36,
-          "lines": 50627,
-          "nonblankLines": 49046,
-          "characters": 4434381,
-          "words": 660965
+          "files": 33,
+          "lines": 50367,
+          "nonblankLines": 48866,
+          "characters": 4401553,
+          "words": 656285
         },
         {
           "language": "JSON",
-          "files": 6,
-          "lines": 21324,
-          "nonblankLines": 21324,
-          "characters": 766328,
-          "words": 76429
+          "files": 4,
+          "lines": 21281,
+          "nonblankLines": 21281,
+          "characters": 765321,
+          "words": 76335
         },
         {
           "language": "Rust",
-          "files": 9,
-          "lines": 4587,
-          "nonblankLines": 4194,
-          "characters": 154305,
-          "words": 13005
+          "files": 4,
+          "lines": 340,
+          "nonblankLines": 289,
+          "characters": 10195,
+          "words": 959
         },
         {
           "language": "Python",
-          "files": 2,
-          "lines": 394,
-          "nonblankLines": 327,
-          "characters": 14232,
-          "words": 1125
-        },
-        {
-          "language": "TypeScript",
-          "files": 5,
-          "lines": 362,
-          "nonblankLines": 340,
-          "characters": 14147,
-          "words": 1251
+          "files": 1,
+          "lines": 207,
+          "nonblankLines": 175,
+          "characters": 7587,
+          "words": 619
         },
         {
           "language": "YAML",
-          "files": 8,
-          "lines": 238,
-          "nonblankLines": 221,
-          "characters": 6087,
-          "words": 603
-        },
-        {
-          "language": "CSS",
-          "files": 1,
-          "lines": 200,
-          "nonblankLines": 192,
-          "characters": 16099,
-          "words": 2113
+          "files": 7,
+          "lines": 194,
+          "nonblankLines": 180,
+          "characters": 4913,
+          "words": 504
         },
         {
           "language": "Git config",
@@ -627,10 +608,10 @@
         {
           "language": "TOML",
           "files": 1,
-          "lines": 36,
-          "nonblankLines": 29,
-          "characters": 791,
-          "words": 116
+          "lines": 32,
+          "nonblankLines": 25,
+          "characters": 583,
+          "words": 84
         },
         {
           "language": "EditorConfig",
@@ -641,19 +622,11 @@
           "words": 38
         },
         {
-          "language": "SQL",
-          "files": 1,
-          "lines": 20,
-          "nonblankLines": 17,
-          "characters": 837,
-          "words": 105
-        },
-        {
           "language": "Environment config",
           "files": 1,
           "lines": 7,
           "nonblankLines": 6,
-          "characters": 249,
+          "characters": 219,
           "words": 20
         }
       ],
@@ -1107,6 +1080,147 @@
       "forks": 0
     },
     {
+      "name": "VireonNoctis.github.io",
+      "fullName": "VireonNoctis/VireonNoctis.github.io",
+      "url": "https://github.com/VireonNoctis/VireonNoctis.github.io",
+      "branch": "main",
+      "relationship": "owned",
+      "role": "Repository owner",
+      "contributionNote": "Repository owned by the account.",
+      "frameworks": [
+        "Vue"
+      ],
+      "files": 231,
+      "lines": 8307,
+      "nonblankLines": 7608,
+      "characters": 1362172,
+      "words": 79464,
+      "languages": [
+        {
+          "language": "CSS",
+          "files": 9,
+          "lines": 3556,
+          "nonblankLines": 3399,
+          "characters": 168111,
+          "words": 13219
+        },
+        {
+          "language": "Markdown",
+          "files": 13,
+          "lines": 1259,
+          "nonblankLines": 955,
+          "characters": 89706,
+          "words": 12128
+        },
+        {
+          "language": "TypeScript",
+          "files": 8,
+          "lines": 1051,
+          "nonblankLines": 1014,
+          "characters": 46589,
+          "words": 4539
+        },
+        {
+          "language": "Vue",
+          "files": 12,
+          "lines": 582,
+          "nonblankLines": 540,
+          "characters": 22650,
+          "words": 1826
+        },
+        {
+          "language": "SVG",
+          "files": 163,
+          "lines": 533,
+          "nonblankLines": 497,
+          "characters": 517325,
+          "words": 42831
+        },
+        {
+          "language": "Rust",
+          "files": 2,
+          "lines": 296,
+          "nonblankLines": 278,
+          "characters": 11724,
+          "words": 903
+        },
+        {
+          "language": "Python",
+          "files": 1,
+          "lines": 219,
+          "nonblankLines": 185,
+          "characters": 8682,
+          "words": 819
+        },
+        {
+          "language": "YAML",
+          "files": 3,
+          "lines": 191,
+          "nonblankLines": 157,
+          "characters": 5889,
+          "words": 551
+        },
+        {
+          "language": "JSON",
+          "files": 6,
+          "lines": 182,
+          "nonblankLines": 182,
+          "characters": 4048,
+          "words": 341
+        },
+        {
+          "language": "Plain text",
+          "files": 4,
+          "lines": 175,
+          "nonblankLines": 149,
+          "characters": 9054,
+          "words": 1369
+        },
+        {
+          "language": "HTML",
+          "files": 4,
+          "lines": 154,
+          "nonblankLines": 153,
+          "characters": 474779,
+          "words": 556
+        },
+        {
+          "language": "JavaScript",
+          "files": 1,
+          "lines": 61,
+          "nonblankLines": 54,
+          "characters": 2243,
+          "words": 251
+        },
+        {
+          "language": "XML",
+          "files": 2,
+          "lines": 18,
+          "nonblankLines": 18,
+          "characters": 530,
+          "words": 24
+        },
+        {
+          "language": "Git config",
+          "files": 2,
+          "lines": 16,
+          "nonblankLines": 14,
+          "characters": 418,
+          "words": 39
+        },
+        {
+          "language": "TOML",
+          "files": 1,
+          "lines": 14,
+          "nonblankLines": 13,
+          "characters": 424,
+          "words": 68
+        }
+      ],
+      "stars": 0,
+      "forks": 0
+    },
+    {
       "name": "Wasting-Time-on.",
       "fullName": "VireonNoctis/Wasting-Time-on.",
       "url": "https://github.com/VireonNoctis/Wasting-Time-on.",
@@ -1185,51 +1299,51 @@
         "Next.js",
         "React"
       ],
-      "files": 126,
-      "lines": 19823,
-      "nonblankLines": 17562,
-      "characters": 874837,
-      "words": 92191,
+      "files": 135,
+      "lines": 22089,
+      "nonblankLines": 19671,
+      "characters": 955685,
+      "words": 100117,
       "languages": [
         {
           "language": "Rust",
-          "files": 9,
-          "lines": 8162,
-          "nonblankLines": 7521,
-          "characters": 250893,
-          "words": 20401
+          "files": 11,
+          "lines": 9297,
+          "nonblankLines": 8557,
+          "characters": 282139,
+          "words": 23213
         },
         {
           "language": "TypeScript",
-          "files": 41,
-          "lines": 5616,
-          "nonblankLines": 5166,
-          "characters": 247746,
-          "words": 22776
+          "files": 45,
+          "lines": 6206,
+          "nonblankLines": 5717,
+          "characters": 272466,
+          "words": 24958
         },
         {
           "language": "Markdown",
           "files": 38,
-          "lines": 3259,
-          "nonblankLines": 2305,
-          "characters": 226903,
-          "words": 32466
+          "lines": 3304,
+          "nonblankLines": 2339,
+          "characters": 231970,
+          "words": 33139
         },
         {
           "language": "CSS",
-          "files": 2,
-          "lines": 1097,
-          "nonblankLines": 1052,
-          "characters": 97695,
-          "words": 11435
+          "files": 3,
+          "lines": 1444,
+          "nonblankLines": 1399,
+          "characters": 108030,
+          "words": 12776
         },
         {
           "language": "SQL",
-          "files": 11,
-          "lines": 450,
-          "nonblankLines": 399,
-          "characters": 17249,
-          "words": 1890
+          "files": 12,
+          "lines": 519,
+          "nonblankLines": 460,
+          "characters": 20038,
+          "words": 2230
         },
         {
           "language": "YAML",
@@ -1270,6 +1384,14 @@
           "nonblankLines": 112,
           "characters": 2872,
           "words": 214
+        },
+        {
+          "language": "SVG",
+          "files": 1,
+          "lines": 80,
+          "nonblankLines": 80,
+          "characters": 6691,
+          "words": 578
         },
         {
           "language": "TOML",
@@ -1369,140 +1491,6 @@
           "nonblankLines": 1,
           "characters": 8,
           "words": 1
-        }
-      ],
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "VireonNoctis.github.io",
-      "fullName": "VireonNoctis/VireonNoctis.github.io",
-      "url": "https://github.com/VireonNoctis/VireonNoctis.github.io",
-      "branch": "main",
-      "relationship": "owned",
-      "role": "Repository owner",
-      "contributionNote": "Repository owned by the account.",
-      "frameworks": [
-        "Three.js",
-        "Vue"
-      ],
-      "files": 219,
-      "lines": 5865,
-      "nonblankLines": 5515,
-      "characters": 773755,
-      "words": 64619,
-      "languages": [
-        {
-          "language": "CSS",
-          "files": 6,
-          "lines": 2182,
-          "nonblankLines": 2125,
-          "characters": 120151,
-          "words": 8643
-        },
-        {
-          "language": "TypeScript",
-          "files": 14,
-          "lines": 1346,
-          "nonblankLines": 1273,
-          "characters": 58355,
-          "words": 5856
-        },
-        {
-          "language": "Vue",
-          "files": 12,
-          "lines": 773,
-          "nonblankLines": 711,
-          "characters": 31351,
-          "words": 2598
-        },
-        {
-          "language": "SVG",
-          "files": 163,
-          "lines": 533,
-          "nonblankLines": 497,
-          "characters": 517325,
-          "words": 42831
-        },
-        {
-          "language": "Rust",
-          "files": 2,
-          "lines": 296,
-          "nonblankLines": 278,
-          "characters": 11724,
-          "words": 903
-        },
-        {
-          "language": "Plain text",
-          "files": 4,
-          "lines": 175,
-          "nonblankLines": 149,
-          "characters": 9054,
-          "words": 1369
-        },
-        {
-          "language": "YAML",
-          "files": 2,
-          "lines": 146,
-          "nonblankLines": 120,
-          "characters": 4730,
-          "words": 441
-        },
-        {
-          "language": "Markdown",
-          "files": 3,
-          "lines": 126,
-          "nonblankLines": 84,
-          "characters": 8421,
-          "words": 1082
-        },
-        {
-          "language": "HTML",
-          "files": 3,
-          "lines": 113,
-          "nonblankLines": 113,
-          "characters": 7666,
-          "words": 381
-        },
-        {
-          "language": "JSON",
-          "files": 4,
-          "lines": 66,
-          "nonblankLines": 66,
-          "characters": 1363,
-          "words": 133
-        },
-        {
-          "language": "JavaScript",
-          "files": 1,
-          "lines": 61,
-          "nonblankLines": 54,
-          "characters": 2243,
-          "words": 251
-        },
-        {
-          "language": "XML",
-          "files": 2,
-          "lines": 18,
-          "nonblankLines": 18,
-          "characters": 530,
-          "words": 24
-        },
-        {
-          "language": "Git config",
-          "files": 2,
-          "lines": 16,
-          "nonblankLines": 14,
-          "characters": 418,
-          "words": 39
-        },
-        {
-          "language": "TOML",
-          "files": 1,
-          "lines": 14,
-          "nonblankLines": 13,
-          "characters": 424,
-          "words": 68
         }
       ],
       "stars": 0,
@@ -1800,6 +1788,140 @@
       "forks": 1
     },
     {
+      "name": "KeelType",
+      "fullName": "VireonNoctis/KeelType",
+      "url": "https://github.com/VireonNoctis/KeelType",
+      "branch": "main",
+      "relationship": "owned",
+      "role": "Repository owner",
+      "contributionNote": "Repository owned by the account.",
+      "frameworks": [
+        "React",
+        "Three.js"
+      ],
+      "files": 88,
+      "lines": 6140,
+      "nonblankLines": 4897,
+      "characters": 336634,
+      "words": 41784,
+      "languages": [
+        {
+          "language": "Markdown",
+          "files": 39,
+          "lines": 3513,
+          "nonblankLines": 2504,
+          "characters": 229240,
+          "words": 32820
+        },
+        {
+          "language": "TypeScript",
+          "files": 7,
+          "lines": 750,
+          "nonblankLines": 680,
+          "characters": 32230,
+          "words": 2656
+        },
+        {
+          "language": "Python",
+          "files": 3,
+          "lines": 575,
+          "nonblankLines": 500,
+          "characters": 19999,
+          "words": 1525
+        },
+        {
+          "language": "YAML",
+          "files": 7,
+          "lines": 349,
+          "nonblankLines": 322,
+          "characters": 11112,
+          "words": 1049
+        },
+        {
+          "language": "JSON",
+          "files": 10,
+          "lines": 279,
+          "nonblankLines": 279,
+          "characters": 5705,
+          "words": 497
+        },
+        {
+          "language": "SVG",
+          "files": 4,
+          "lines": 267,
+          "nonblankLines": 245,
+          "characters": 24072,
+          "words": 2064
+        },
+        {
+          "language": "Kotlin",
+          "files": 4,
+          "lines": 127,
+          "nonblankLines": 113,
+          "characters": 4528,
+          "words": 365
+        },
+        {
+          "language": "Batch",
+          "files": 1,
+          "lines": 112,
+          "nonblankLines": 93,
+          "characters": 4664,
+          "words": 459
+        },
+        {
+          "language": "XML",
+          "files": 5,
+          "lines": 75,
+          "nonblankLines": 75,
+          "characters": 3068,
+          "words": 141
+        },
+        {
+          "language": "Git config",
+          "files": 3,
+          "lines": 41,
+          "nonblankLines": 39,
+          "characters": 553,
+          "words": 70
+        },
+        {
+          "language": "EditorConfig",
+          "files": 1,
+          "lines": 21,
+          "nonblankLines": 16,
+          "characters": 255,
+          "words": 38
+        },
+        {
+          "language": "Properties",
+          "files": 2,
+          "lines": 14,
+          "nonblankLines": 14,
+          "characters": 487,
+          "words": 15
+        },
+        {
+          "language": "HTML",
+          "files": 1,
+          "lines": 14,
+          "nonblankLines": 14,
+          "characters": 470,
+          "words": 43
+        },
+        {
+          "language": "Environment config",
+          "files": 1,
+          "lines": 3,
+          "nonblankLines": 3,
+          "characters": 251,
+          "words": 42
+        }
+      ],
+      "stars": 0,
+      "forks": 0
+    },
+    {
       "name": "VireonNoctis",
       "fullName": "VireonNoctis/VireonNoctis",
       "url": "https://github.com/VireonNoctis/VireonNoctis",
@@ -1808,19 +1930,19 @@
       "role": "Repository owner",
       "contributionNote": "Repository owned by the account.",
       "frameworks": [],
-      "files": 17,
-      "lines": 3490,
-      "nonblankLines": 3366,
-      "characters": 299158,
-      "words": 24844,
+      "files": 19,
+      "lines": 3805,
+      "nonblankLines": 3681,
+      "characters": 308574,
+      "words": 25409,
       "languages": [
         {
           "language": "JSON",
-          "files": 2,
-          "lines": 2311,
-          "nonblankLines": 2311,
-          "characters": 52322,
-          "words": 4335
+          "files": 4,
+          "lines": 2623,
+          "nonblankLines": 2623,
+          "characters": 61285,
+          "words": 4871
         },
         {
           "language": "Python",
@@ -1833,10 +1955,10 @@
         {
           "language": "SVG",
           "files": 11,
-          "lines": 175,
-          "nonblankLines": 157,
-          "characters": 194324,
-          "words": 16642
+          "lines": 178,
+          "nonblankLines": 160,
+          "characters": 194776,
+          "words": 16670
         },
         {
           "language": "YAML",
@@ -1851,8 +1973,8 @@
           "files": 1,
           "lines": 69,
           "nonblankLines": 50,
-          "characters": 11676,
-          "words": 395
+          "characters": 11677,
+          "words": 396
         }
       ],
       "stars": 0,
