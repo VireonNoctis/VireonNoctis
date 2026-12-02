@@ -1,17 +1,17 @@
 {
   "schemaVersion": 4,
   "owner": "VireonNoctis",
-  "generatedAt": "2026-12-01T16:10:12Z",
+  "generatedAt": "2026-12-02T21:38:17Z",
   "scope": "Current default-branch snapshots of eligible public repositories owned by VireonNoctis plus public external repositories explicitly listed as contributor projects or discovered through commits attributed to the GitHub login. Counts cover tracked text-based source, configuration, and documentation; dependency/build/generated directories, lockfiles, binary files, and files over 1 MB are excluded. These repository-wide footprint totals are not line-by-line authorship attribution. Language counts follow tracked file extensions; detected frameworks are stored separately; manually supplied project estimates are kept separate from repository scans.",
   "discoveryWarning": null,
   "totals": {
     "files": 3854,
-    "lines": 832535,
-    "nonblankLines": 753375,
-    "characters": 36739061,
-    "words": 3826807,
-    "stars": 3,
-    "forks": 4,
+    "lines": 832657,
+    "nonblankLines": 753497,
+    "characters": 36741828,
+    "words": 3827030,
+    "stars": 4,
+    "forks": 5,
     "repositories": 22,
     "ownedRepositories": 20,
     "contributorRepositories": 2,
@@ -19,10 +19,10 @@
   },
   "ownedTotals": {
     "files": 3183,
-    "lines": 617982,
-    "nonblankLines": 560668,
-    "characters": 27611381,
-    "words": 2992888,
+    "lines": 618104,
+    "nonblankLines": 560790,
+    "characters": 27614148,
+    "words": 2993111,
     "stars": 2,
     "forks": 1,
     "repositories": 20
@@ -33,8 +33,8 @@
     "nonblankLines": 192707,
     "characters": 9127680,
     "words": 833919,
-    "stars": 1,
-    "forks": 3,
+    "stars": 2,
+    "forks": 4,
     "repositories": 2
   },
   "languages": [
@@ -81,10 +81,10 @@
     {
       "language": "JSON",
       "files": 94,
-      "lines": 36760,
-      "nonblankLines": 36760,
-      "characters": 1200835,
-      "words": 111036
+      "lines": 36882,
+      "nonblankLines": 36882,
+      "characters": 1203601,
+      "words": 111259
     },
     {
       "language": "Kotlin",
@@ -179,7 +179,7 @@
       "files": 187,
       "lines": 1137,
       "nonblankLines": 1061,
-      "characters": 754914,
+      "characters": 754915,
       "words": 63104
     },
     {
@@ -903,8 +903,8 @@
           "words": 68
         }
       ],
-      "stars": 1,
-      "forks": 2
+      "stars": 2,
+      "forks": 3
     },
     {
       "name": "PrivaCage",
@@ -1931,18 +1931,18 @@
       "contributionNote": "Repository owned by the account.",
       "frameworks": [],
       "files": 19,
-      "lines": 3805,
-      "nonblankLines": 3681,
-      "characters": 308574,
-      "words": 25409,
+      "lines": 3927,
+      "nonblankLines": 3803,
+      "characters": 311341,
+      "words": 25632,
       "languages": [
         {
           "language": "JSON",
           "files": 4,
-          "lines": 2623,
-          "nonblankLines": 2623,
-          "characters": 61285,
-          "words": 4871
+          "lines": 2745,
+          "nonblankLines": 2745,
+          "characters": 64051,
+          "words": 5094
         },
         {
           "language": "Python",
@@ -1957,7 +1957,7 @@
           "files": 11,
           "lines": 178,
           "nonblankLines": 160,
-          "characters": 194776,
+          "characters": 194777,
           "words": 16670
         },
         {
