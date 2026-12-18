@@ -1,15 +1,15 @@
 {
   "schemaVersion": 4,
   "owner": "VireonNoctis",
-  "generatedAt": "2026-12-17T05:55:52Z",
+  "generatedAt": "2026-12-18T05:27:53Z",
   "scope": "Current default-branch snapshots of eligible public repositories owned by VireonNoctis plus public external repositories explicitly listed as contributor projects or discovered through commits attributed to the GitHub login. Counts cover tracked text-based source, configuration, and documentation; dependency/build/generated directories, lockfiles, binary files, and files over 1 MB are excluded. These repository-wide footprint totals are not line-by-line authorship attribution. Language counts follow tracked file extensions; detected frameworks are stored separately; manually supplied project estimates are kept separate from repository scans.",
   "discoveryWarning": null,
   "totals": {
-    "files": 3771,
-    "lines": 820128,
-    "nonblankLines": 741981,
-    "characters": 36860420,
-    "words": 3793939,
+    "files": 3762,
+    "lines": 820008,
+    "nonblankLines": 741872,
+    "characters": 36671428,
+    "words": 3777836,
     "stars": 4,
     "forks": 4,
     "repositories": 22,
@@ -18,11 +18,11 @@
     "failedRepositories": 1
   },
   "ownedTotals": {
-    "files": 3556,
-    "lines": 729851,
-    "nonblankLines": 664294,
-    "characters": 32857279,
-    "words": 3428662,
+    "files": 3547,
+    "lines": 729731,
+    "nonblankLines": 664185,
+    "characters": 32668287,
+    "words": 3412559,
     "stars": 2,
     "forks": 1,
     "repositories": 21
@@ -57,10 +57,10 @@
     {
       "language": "Markdown",
       "files": 370,
-      "lines": 89014,
-      "nonblankLines": 77827,
-      "characters": 7245406,
-      "words": 1053649
+      "lines": 89028,
+      "nonblankLines": 77834,
+      "characters": 7246374,
+      "words": 1053843
     },
     {
       "language": "SQL",
@@ -192,11 +192,11 @@
     },
     {
       "language": "SVG",
-      "files": 183,
-      "lines": 1225,
-      "nonblankLines": 1145,
-      "characters": 760696,
-      "words": 63606
+      "files": 174,
+      "lines": 1091,
+      "nonblankLines": 1029,
+      "characters": 570736,
+      "words": 47309
     },
     {
       "language": "Git config",
@@ -329,8 +329,8 @@
   ],
   "githubActivity": {
     "available": true,
-    "totalCommits": 2452,
-    "currentStreakDays": 1,
+    "totalCommits": 2453,
+    "currentStreakDays": 2,
     "longestStreakDays": 29,
     "streakBasis": "GitHub contribution calendar"
   },
@@ -1891,65 +1891,6 @@
       "forks": 0
     },
     {
-      "name": "VireonNoctis",
-      "fullName": "VireonNoctis/VireonNoctis",
-      "url": "https://github.com/VireonNoctis/VireonNoctis",
-      "branch": "main",
-      "relationship": "owned",
-      "role": "Repository owner",
-      "contributionNote": "Repository owned by the account.",
-      "frameworks": [],
-      "files": 19,
-      "lines": 3896,
-      "nonblankLines": 3772,
-      "characters": 310633,
-      "words": 25573,
-      "languages": [
-        {
-          "language": "JSON",
-          "files": 4,
-          "lines": 2714,
-          "nonblankLines": 2714,
-          "characters": 63344,
-          "words": 5035
-        },
-        {
-          "language": "Python",
-          "files": 2,
-          "lines": 857,
-          "nonblankLines": 775,
-          "characters": 38578,
-          "words": 3260
-        },
-        {
-          "language": "SVG",
-          "files": 11,
-          "lines": 178,
-          "nonblankLines": 160,
-          "characters": 194776,
-          "words": 16670
-        },
-        {
-          "language": "YAML",
-          "files": 1,
-          "lines": 78,
-          "nonblankLines": 73,
-          "characters": 2258,
-          "words": 212
-        },
-        {
-          "language": "Markdown",
-          "files": 1,
-          "lines": 69,
-          "nonblankLines": 50,
-          "characters": 11677,
-          "words": 396
-        }
-      ],
-      "stars": 0,
-      "forks": 0
-    },
-    {
       "name": "Universe-Explorer",
       "fullName": "VireonNoctis/Universe-Explorer",
       "url": "https://github.com/VireonNoctis/Universe-Explorer",
@@ -2196,6 +2137,65 @@
           "nonblankLines": 2,
           "characters": 55,
           "words": 11
+        }
+      ],
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "VireonNoctis",
+      "fullName": "VireonNoctis/VireonNoctis",
+      "url": "https://github.com/VireonNoctis/VireonNoctis",
+      "branch": "main",
+      "relationship": "owned",
+      "role": "Repository owner",
+      "contributionNote": "Repository owned by the account.",
+      "frameworks": [],
+      "files": 10,
+      "lines": 3776,
+      "nonblankLines": 3663,
+      "characters": 121641,
+      "words": 9470,
+      "languages": [
+        {
+          "language": "JSON",
+          "files": 4,
+          "lines": 2714,
+          "nonblankLines": 2714,
+          "characters": 63344,
+          "words": 5035
+        },
+        {
+          "language": "Python",
+          "files": 2,
+          "lines": 857,
+          "nonblankLines": 775,
+          "characters": 38578,
+          "words": 3260
+        },
+        {
+          "language": "Markdown",
+          "files": 1,
+          "lines": 83,
+          "nonblankLines": 57,
+          "characters": 12645,
+          "words": 590
+        },
+        {
+          "language": "YAML",
+          "files": 1,
+          "lines": 78,
+          "nonblankLines": 73,
+          "characters": 2258,
+          "words": 212
+        },
+        {
+          "language": "SVG",
+          "files": 2,
+          "lines": 44,
+          "nonblankLines": 44,
+          "characters": 4816,
+          "words": 373
         }
       ],
       "stars": 0,
