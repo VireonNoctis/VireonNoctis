@@ -1,15 +1,15 @@
 {
   "schemaVersion": 4,
   "owner": "VireonNoctis",
-  "generatedAt": "2026-12-20T05:06:44Z",
+  "generatedAt": "2026-12-21T05:44:24Z",
   "scope": "Current default-branch snapshots of eligible public repositories owned by VireonNoctis plus public external repositories explicitly listed as contributor projects or discovered through commits attributed to the GitHub login. Counts cover tracked text-based source, configuration, and documentation; dependency/build/generated directories, lockfiles, binary files, and files over 1 MB are excluded. These repository-wide footprint totals are not line-by-line authorship attribution. Language counts follow tracked file extensions; detected frameworks are stored separately; manually supplied project estimates are kept separate from repository scans.",
   "discoveryWarning": null,
   "totals": {
-    "files": 3762,
-    "lines": 820008,
-    "nonblankLines": 741872,
-    "characters": 36671420,
-    "words": 3777836,
+    "files": 3778,
+    "lines": 822736,
+    "nonblankLines": 744346,
+    "characters": 36784406,
+    "words": 3787335,
     "stars": 4,
     "forks": 4,
     "repositories": 22,
@@ -18,11 +18,11 @@
     "failedRepositories": 1
   },
   "ownedTotals": {
-    "files": 3547,
-    "lines": 729731,
-    "nonblankLines": 664185,
-    "characters": 32668279,
-    "words": 3412559,
+    "files": 3563,
+    "lines": 732459,
+    "nonblankLines": 666659,
+    "characters": 32781265,
+    "words": 3422058,
     "stars": 2,
     "forks": 1,
     "repositories": 21
@@ -49,18 +49,18 @@
     {
       "language": "Python",
       "files": 229,
-      "lines": 100556,
-      "nonblankLines": 87032,
-      "characters": 4303297,
-      "words": 369735
+      "lines": 100625,
+      "nonblankLines": 87090,
+      "characters": 4306163,
+      "words": 369942
     },
     {
       "language": "Markdown",
       "files": 370,
-      "lines": 89028,
-      "nonblankLines": 77834,
-      "characters": 7246374,
-      "words": 1053843
+      "lines": 89089,
+      "nonblankLines": 77870,
+      "characters": 7254463,
+      "words": 1054958
     },
     {
       "language": "SQL",
@@ -72,11 +72,11 @@
     },
     {
       "language": "JSON",
-      "files": 95,
-      "lines": 36783,
-      "nonblankLines": 36783,
-      "characters": 1201350,
-      "words": 111096
+      "files": 96,
+      "lines": 36794,
+      "nonblankLines": 36794,
+      "characters": 1201781,
+      "words": 111142
     },
     {
       "language": "Rust",
@@ -88,11 +88,11 @@
     },
     {
       "language": "Kotlin",
-      "files": 117,
-      "lines": 26245,
-      "nonblankLines": 24219,
-      "characters": 1141082,
-      "words": 90769
+      "files": 130,
+      "lines": 28790,
+      "nonblankLines": 26548,
+      "characters": 1241026,
+      "words": 98810
     },
     {
       "language": "CSS",
@@ -145,10 +145,10 @@
     {
       "language": "YAML",
       "files": 70,
-      "lines": 3504,
-      "nonblankLines": 3253,
-      "characters": 110936,
-      "words": 10143
+      "lines": 3520,
+      "nonblankLines": 3267,
+      "characters": 111552,
+      "words": 10192
     },
     {
       "language": "Plain text",
@@ -216,11 +216,11 @@
     },
     {
       "language": "XML",
-      "files": 23,
-      "lines": 517,
-      "nonblankLines": 506,
-      "characters": 21183,
-      "words": 883
+      "files": 25,
+      "lines": 543,
+      "nonblankLines": 532,
+      "characters": 22223,
+      "words": 924
     },
     {
       "language": "Swift",
@@ -329,8 +329,8 @@
   ],
   "githubActivity": {
     "available": true,
-    "totalCommits": 2453,
-    "currentStreakDays": 0,
+    "totalCommits": 2463,
+    "currentStreakDays": 1,
     "longestStreakDays": 29,
     "streakBasis": "GitHub contribution calendar"
   },
@@ -1674,6 +1674,140 @@
       "forks": 0
     },
     {
+      "name": "KeelType",
+      "fullName": "VireonNoctis/KeelType",
+      "url": "https://github.com/VireonNoctis/KeelType",
+      "branch": "main",
+      "relationship": "owned",
+      "role": "Repository owner",
+      "contributionNote": "Repository owned by the account.",
+      "frameworks": [
+        "React",
+        "Three.js"
+      ],
+      "files": 104,
+      "lines": 8868,
+      "nonblankLines": 7371,
+      "characters": 449620,
+      "words": 51283,
+      "languages": [
+        {
+          "language": "Markdown",
+          "files": 39,
+          "lines": 3574,
+          "nonblankLines": 2540,
+          "characters": 237329,
+          "words": 33935
+        },
+        {
+          "language": "Kotlin",
+          "files": 17,
+          "lines": 2672,
+          "nonblankLines": 2442,
+          "characters": 104472,
+          "words": 8406
+        },
+        {
+          "language": "TypeScript",
+          "files": 7,
+          "lines": 750,
+          "nonblankLines": 680,
+          "characters": 32230,
+          "words": 2656
+        },
+        {
+          "language": "Python",
+          "files": 3,
+          "lines": 644,
+          "nonblankLines": 558,
+          "characters": 22865,
+          "words": 1732
+        },
+        {
+          "language": "YAML",
+          "files": 7,
+          "lines": 365,
+          "nonblankLines": 336,
+          "characters": 11728,
+          "words": 1098
+        },
+        {
+          "language": "JSON",
+          "files": 11,
+          "lines": 290,
+          "nonblankLines": 290,
+          "characters": 6136,
+          "words": 543
+        },
+        {
+          "language": "SVG",
+          "files": 4,
+          "lines": 267,
+          "nonblankLines": 245,
+          "characters": 24072,
+          "words": 2064
+        },
+        {
+          "language": "Batch",
+          "files": 1,
+          "lines": 112,
+          "nonblankLines": 93,
+          "characters": 4664,
+          "words": 459
+        },
+        {
+          "language": "XML",
+          "files": 7,
+          "lines": 101,
+          "nonblankLines": 101,
+          "characters": 4108,
+          "words": 182
+        },
+        {
+          "language": "Git config",
+          "files": 3,
+          "lines": 41,
+          "nonblankLines": 39,
+          "characters": 553,
+          "words": 70
+        },
+        {
+          "language": "EditorConfig",
+          "files": 1,
+          "lines": 21,
+          "nonblankLines": 16,
+          "characters": 255,
+          "words": 38
+        },
+        {
+          "language": "Properties",
+          "files": 2,
+          "lines": 14,
+          "nonblankLines": 14,
+          "characters": 487,
+          "words": 15
+        },
+        {
+          "language": "HTML",
+          "files": 1,
+          "lines": 14,
+          "nonblankLines": 14,
+          "characters": 470,
+          "words": 43
+        },
+        {
+          "language": "Environment config",
+          "files": 1,
+          "lines": 3,
+          "nonblankLines": 3,
+          "characters": 251,
+          "words": 42
+        }
+      ],
+      "stars": 0,
+      "forks": 0
+    },
+    {
       "name": "SwarmForge",
       "fullName": "VireonNoctis/SwarmForge",
       "url": "https://github.com/VireonNoctis/SwarmForge",
@@ -1755,140 +1889,6 @@
       ],
       "stars": 0,
       "forks": 1
-    },
-    {
-      "name": "KeelType",
-      "fullName": "VireonNoctis/KeelType",
-      "url": "https://github.com/VireonNoctis/KeelType",
-      "branch": "main",
-      "relationship": "owned",
-      "role": "Repository owner",
-      "contributionNote": "Repository owned by the account.",
-      "frameworks": [
-        "React",
-        "Three.js"
-      ],
-      "files": 88,
-      "lines": 6140,
-      "nonblankLines": 4897,
-      "characters": 336634,
-      "words": 41784,
-      "languages": [
-        {
-          "language": "Markdown",
-          "files": 39,
-          "lines": 3513,
-          "nonblankLines": 2504,
-          "characters": 229240,
-          "words": 32820
-        },
-        {
-          "language": "TypeScript",
-          "files": 7,
-          "lines": 750,
-          "nonblankLines": 680,
-          "characters": 32230,
-          "words": 2656
-        },
-        {
-          "language": "Python",
-          "files": 3,
-          "lines": 575,
-          "nonblankLines": 500,
-          "characters": 19999,
-          "words": 1525
-        },
-        {
-          "language": "YAML",
-          "files": 7,
-          "lines": 349,
-          "nonblankLines": 322,
-          "characters": 11112,
-          "words": 1049
-        },
-        {
-          "language": "JSON",
-          "files": 10,
-          "lines": 279,
-          "nonblankLines": 279,
-          "characters": 5705,
-          "words": 497
-        },
-        {
-          "language": "SVG",
-          "files": 4,
-          "lines": 267,
-          "nonblankLines": 245,
-          "characters": 24072,
-          "words": 2064
-        },
-        {
-          "language": "Kotlin",
-          "files": 4,
-          "lines": 127,
-          "nonblankLines": 113,
-          "characters": 4528,
-          "words": 365
-        },
-        {
-          "language": "Batch",
-          "files": 1,
-          "lines": 112,
-          "nonblankLines": 93,
-          "characters": 4664,
-          "words": 459
-        },
-        {
-          "language": "XML",
-          "files": 5,
-          "lines": 75,
-          "nonblankLines": 75,
-          "characters": 3068,
-          "words": 141
-        },
-        {
-          "language": "Git config",
-          "files": 3,
-          "lines": 41,
-          "nonblankLines": 39,
-          "characters": 553,
-          "words": 70
-        },
-        {
-          "language": "EditorConfig",
-          "files": 1,
-          "lines": 21,
-          "nonblankLines": 16,
-          "characters": 255,
-          "words": 38
-        },
-        {
-          "language": "Properties",
-          "files": 2,
-          "lines": 14,
-          "nonblankLines": 14,
-          "characters": 487,
-          "words": 15
-        },
-        {
-          "language": "HTML",
-          "files": 1,
-          "lines": 14,
-          "nonblankLines": 14,
-          "characters": 470,
-          "words": 43
-        },
-        {
-          "language": "Environment config",
-          "files": 1,
-          "lines": 3,
-          "nonblankLines": 3,
-          "characters": 251,
-          "words": 42
-        }
-      ],
-      "stars": 0,
-      "forks": 0
     },
     {
       "name": "Universe-Explorer",
